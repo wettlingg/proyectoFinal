@@ -119,15 +119,12 @@ svg {
 
 body {
     min-height: 100vh;
-    /* color: var(--color-main); */
     hyphens: auto;
     font-smooth: always;
     background-color: #F2F2F2;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 }
-
-
 
 /* ------------------ */
 /* Header */
@@ -167,15 +164,12 @@ body {
     align-items: center;
 
     cursor: pointer;
-    /* pointer-events: none; */
-
     display: none;
 }
 
 .Header-logo {
-    max-width: 200px;
+    max-width: 250px;
 
-    flex: 1;
     display: flex;
     flex-flow: row nowrap;
     justify-content: center;
@@ -183,17 +177,23 @@ body {
 
 }
 
-.Header-svg {}
+.Header-img {
+    width: 100%;
+    min-height: auto;
+    object-fit: contain;
+}
 
 /* ------------------ */
 /* Header menu */
 
 .Header-nav {
-    flex: 1;
+
+    margin: 0 2rem 0 0;
 
     display: flex;
     justify-content: flex-end;
     align-items: center;
+
 }
 
 .Header-list {
@@ -202,7 +202,7 @@ body {
 }
 
 .Header-item {
-    font-size: 1.2rem;
+    font-size: 1.3rem;
 }
 
 .Header-link {
@@ -211,14 +211,14 @@ body {
 }
 
 .Header-link--menu:hover {
-    background-color: var(--color-main);
-    color: var(--color-secondary);
+    background-color: var(--color-secondary);
+    color: var(--color-tertiary);
 
-    padding: .5rem;
+    padding: .6rem;
     border-radius: 5px;
 
     transform: scale(1.1);
-    font-size: 1rem;
+    font-size: 1.2rem;
     font-weight: 600;
 
 }
@@ -239,6 +239,7 @@ body {
     opacity: 0;
     visibility: hidden;
     transform: translateY(-10px);
+
     transition: all .3s ease;
 }
 
@@ -277,16 +278,27 @@ body {
 /* RESPONSIVE */
 
 @media(max-width:900px) {
+
+
+
+    .Header-toggle {
+        display: flex;
+        ;
+    }
+
+
     .Header-nav {
         display: none;
     }
 
-    .Header-toggle {
-        /* display: block;
-        visibility: visible; */
-        display: flex;
-    }
 }
+
+
+/* .Header-logo {
+    flex: 0;
+    justify-content: flex-end;
+    background-color: red;
+} */
 
 /* ------------------ */
 /* HERO */
@@ -1262,6 +1274,7 @@ body {
     max-height: 60vh;
     object-fit: contain;
 }
+
 .Lightbox-recommendations {
     width: 90%;
     min-height: 50vh;
@@ -2506,10 +2519,10 @@ body {
 }
 
 .Checkout-paymentOption {
-      border-radius: 12px;
+    border-radius: 12px;
     border: 1px solid rgba(0, 0, 0, 0.1);
-    background-color: var(--color-tertiary); 
-    
+    background-color: var(--color-tertiary);
+
     display: flex;
     align-items: center;
     gap: 0.75rem;
@@ -2517,7 +2530,7 @@ body {
     font-size: 0.95rem;
     color: var(--color-main);
     padding: 0.75rem 1rem;
- 
+
     transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
     cursor: pointer;
 }
