@@ -151,3 +151,24 @@ if (lightboxWishlistIcon) {
 }
 
 //-----------------------------------------------------------------
+  /// IAAAAAA
+
+document.addEventListener("DOMContentLoaded", () => {
+  const params = new URLSearchParams(window.location.search);
+  const libro = params.get("libro");
+
+  if (libro) {
+    const elemento = document.querySelector(`[data-libro="${libro}"]`);
+    
+    if (elemento) {
+      // Scroll suave hasta el libro
+      elemento.scrollIntoView({ behavior: "smooth", block: "center" });
+
+      // Espera un poco y abre el lightbox
+      setTimeout(() => {
+        const boton = elemento.querySelector(".Catalog-btn--open");
+        if (boton) boton.click();
+      }, 500);
+    }
+  }
+});
