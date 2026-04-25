@@ -120,7 +120,7 @@ body {
     min-height: 100vh;
     hyphens: auto;
     font-smooth: always;
-    background-color: var(--color-tertiary);
+    background-color:#fcfbf8;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     overflow-x: hidden;
@@ -361,6 +361,29 @@ body {
     width: clamp(250px, 50vw, 1000px);
 }
 
+@media (max-width: 600px) {
+
+    .Hero-content {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+    }
+
+    .Hero-text {
+        order: 1;
+        padding-bottom: 1rem; 
+    }
+
+    .Hero-media {
+        order: 2;
+        min-height: 30vh; 
+    }
+
+    .Hero-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
 
 
 /* ------------------ */

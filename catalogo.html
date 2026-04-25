@@ -1,3 +1,12 @@
+<!-- Descripción: Este archivo HTML contiene el catálogo del sitio web.
+Estructura general:
+- Encabezado 
+- Barra de navegación
+- Categorías de géneros literarios
+- Catálogo completo de la editorial
++ Carrito de compra / + Wishlist 
+- Pie de página/Footer -->
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -20,7 +29,10 @@
 
 <body>
 
-    <!-- HEADER -->
+    <!-- 
+    HEADER de la página web
+    Descripción: En esta sección contamos con la agrupación de todas las subpaginas dentro de la web (Logotipo + menú superior).
+    -->
     <header class="Header">
 
         <button class="Header-toggle" aria-label="Abrir menú">
@@ -76,8 +88,9 @@
     <!-- MAIN -->
     <main>
 
-        <!-- INTRO -->
-
+        <!-- INTRO 
+         Descripción: En esta sección reforzamos con el logotipo principal y el tema principal de la pagina actual.
+         -->
         <div class="Intro">
             <div class="Intro-logo">
                 <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" fill-rule="evenodd" stroke-linejoin="round"
@@ -97,8 +110,9 @@
             <h2 class="Intro-title">CATÁLOGO</h2>
         </div>
 
-        <!-- LITERARY GENRE -->
-
+        <!-- GÉNEROS LITERARIOS
+         Descripción: En esta sección tenemos los distintos géneros literarios que cuenta la editorial online.
+         -->
         <section class="Genre">
 
             <h3 class="Genre-title">[ GÉNEROS LITERARIOS ]</h3>
@@ -303,9 +317,9 @@
             </div>
         </section>
 
-
-        <!-- CATALOGUE -->
-
+        <!-- CATÁLOGO
+         Descripción: En esta sección está el catalogo completo y también por géneros.
+         -->
         <section class="Catalog">
 
             <header class="Catalog-header">
@@ -973,7 +987,7 @@
                 </article>
 
 
-                
+
 
                 <article class="Catalog-book" data-genre="poesia">
 
@@ -1112,8 +1126,9 @@
             </div>
         </section>
 
-        <!-- LIGHTBOX -->
-
+        <!-- LIGHTBOX 
+         Descripción: En esta sección están los lightbox individuales de cada libro con su contenido respectivo.
+         -->
         <section class="Lightbox">
 
             <div class="Lightbox-overlay">
@@ -1150,75 +1165,82 @@
 
     </main>
 
+    <!--ASIDES
+        Descripción:En estas secciones se encuentra el codigo del carrito de compra y Wishlist.
+        -->
+    <!-- FLOATING ACTIONS // aside -->
+    <aside class="Shop-actions" aria-label="Purchase actions">
 
+        <!-- CARRITO -->
 
-           <!--Todos los asides juntos al final del main -->
-        <!-- FLOATING ACTIONS // aside -->
-        <aside class="Shop-actions" aria-label="Purchase actions">
+        <a href="#" class="Shop-actions-item Shop-actions-item--cart" aria-label="See cart">
+            <span id="cartCount" class="CartBadge">0</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="Shop-actions-icon"
+                viewBox="0 0 16 16">
+                <path
+                    d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2" />
+            </svg>
+        </a>
 
-            <!-- CARRITO -->
+        <!-- WISHLIST -->
 
-            <a href="#" class="Shop-actions-item Shop-actions-item--cart" aria-label="See cart">
-                <span id="cartCount" class="CartBadge">0</span>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                    class="Shop-actions-icon" viewBox="0 0 16 16">
-                    <path
-                        d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2" />
-                </svg>
-            </a>
+        <a href="#" class="Shop-actions-item Shop-actions-item--wishlist" aria-label="Wishlist">
+            <span id="wishlistCount" class="Shop-badge">0</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="Shop-actions-icon"
+                viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M8 4.41c1.387-1.425 4.854 1.07 0 4.277C3.146 5.48 6.613 2.986 8 4.412z" />
+                <path
+                    d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v13.5a.5.5 0 0 1-.777.416L8 13.101l-5.223 2.815A.5.5 0 0 1 2 15.5zm2-1a1 1 0 0 0-1 1v12.566l4.723-2.482a.5.5 0 0 1 .554 0L13 14.566V2a1 1 0 0 0-1-1z" />
+            </svg>
+        </a>
 
-            <!-- WISHLIST -->
+    </aside>
 
-            <a href="#" class="Shop-actions-item Shop-actions-item--wishlist" aria-label="Wishlist">
-                <span id="wishlistCount" class="Shop-badge">0</span>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                    class="Shop-actions-icon" viewBox="0 0 16 16">
-                    <path fill-rule="evenodd"
-                        d="M8 4.41c1.387-1.425 4.854 1.07 0 4.277C3.146 5.48 6.613 2.986 8 4.412z" />
-                    <path
-                        d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v13.5a.5.5 0 0 1-.777.416L8 13.101l-5.223 2.815A.5.5 0 0 1 2 15.5zm2-1a1 1 0 0 0-1 1v12.566l4.723-2.482a.5.5 0 0 1 .554 0L13 14.566V2a1 1 0 0 0-1-1z" />
-                </svg>
-            </a>
+    <!-- USO DE LA IA  -->
+    <!-- CARRITO DE COMPRAS 
+         Descripción: En el carrito se van agregando los libros elegidos en el catálogo.
+         -->
+    <aside class="CartPanel" id="cartPanel">
 
-        </aside>
+        <header class="CartPanel-header">
+            <h2 class="CartPanel-text">Carrito</h2>
+            <button class="CartPanel-close" aria-label="Cerrar carrito">×</button>
+        </header>
 
-        <!-- USO DE LA IA PARA CARRITO DE COMPRAS -->
+        <div class="CartPanel-content" id="cartContent"></div>
 
-        <aside class="CartPanel" id="cartPanel">
+        <p id="emptyCartMessage" class="CartEmpty">
+            Tu carrito está vacío ):</p>
 
-            <header class="CartPanel-header">
-                <h2 class="CartPanel-text">Carrito</h2>
-                <button class="CartPanel-close" aria-label="Cerrar carrito">×</button>
-            </header>
+        <footer class="CartPanel-footer">
 
-            <div class="CartPanel-content" id="cartContent"></div>
+            <p>Total: <span id="cartTotal">0 €</span></p>
 
-            <p id="emptyCartMessage" class="CartEmpty">
-                Tu carrito está vacío ):</p>
+            <button id="goCheckout" class="Checkout-btn">Finalizar compra</button>
 
-            <footer class="CartPanel-footer">
+        </footer>
 
-                <p>Total: <span id="cartTotal">0 €</span></p>
+    </aside>
 
-                <button id="goCheckout" class="Checkout-btn">Finalizar compra</button>
+    <!-- USO DE LA IA  -->
+    <!-- WISHLIST
+        Descripción: En esta sección se van guardando los libros de interes y directamente desde acá se pueden agregar al carrito de compra.
+        -->
+    <aside class="WishlistPanel" id="wishlistPanel">
 
-            </footer>
+        <header class="WishlistPanel-header">
+            <h2 class="WishlistPanel-title">Wishlist</h2>
+            <button class="WishlistPanel-close">×</button>
+        </header>
 
-        </aside>
+        <div class="WishlistPanel-content" id="wishlistContent"></div>
+    </aside>
 
-        <!-- USO DE LA IA PARA WISHLIST -->
-        <aside class="WishlistPanel" id="wishlistPanel">
-
-            <header class="WishlistPanel-header">
-                <h2 class="WishlistPanel-title">Wishlist</h2>
-                <button class="WishlistPanel-close">×</button>
-            </header>
-
-            <div class="WishlistPanel-content" id="wishlistContent"></div>
-        </aside>
     </main>
 
-    <!-- Footer -->
+    <!-- FOOTER
+     Descripción: En esta sección se muestran las RRSS que tiene la editorial y mail para contactarnos
+     -->
     <footer class="Footer">
         <div class="Footer-info">
             <ul class="Footer-ul">

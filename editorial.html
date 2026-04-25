@@ -1,3 +1,12 @@
+<!-- Descripción: Este archivo HTML contiene información importante acerca de la editorial.
+Estructura general:
+- Encabezado 
+- Barra de navegación
+- Línea editorial
+- Origen y sentido de la editorial
++ Carrito de compra / + Wishlist 
+- Pie de página/Footer -->
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -18,7 +27,11 @@
 </head>
 
 <body>
-    <!-- HEADER -->
+
+    <!-- 
+    HEADER de la página web
+    Descripción: En esta sección contamos con la agrupación de todas las subpaginas dentro de la web (Logotipo + menú superior).
+    -->
     <header class="Header">
 
         <button class="Header-toggle" aria-label="Abrir menú">
@@ -73,10 +86,9 @@
 
     <main>
 
-
-
-        <!-- INTRO -->
-
+        <!-- INTRO 
+         Descripción: En esta sección reforzamos con el logotipo principal y el tema principal de la pagina actual.
+         -->
         <div class="Intro">
             <div class="Intro-logo">
                 <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" fill-rule="evenodd" stroke-linejoin="round"
@@ -95,164 +107,167 @@
 
             <h2 class="Intro-title">EDITORIAL</h2>
         </div>
-
-
-        <!-- Editorial -->
-
+        <!-- EDITORIAL -->
+        <!-- LÍNEA EDITORIAL 
+         Descripción: En esta sección está la descripción general deL proyecto de la editorial.
+         -->
         <div class="Editorial">
-
             <h2 class="Editorial-title">[ UN POCO MÁS DE NOSOTRXS ]</h2>
 
-                <section class="Editorial-wrapper">
-                    <h2 class="Editorial-main">
-                        <span class="Editorial-span Editorial-span--main">LÍNEA</span>
-                        <span class="Editorial-span Editorial-span--sub">EDITORIAL</span>
-                    </h2>
+            <section class="Editorial-wrapper">
+                <h2 class="Editorial-main">
+                    <span class="Editorial-span Editorial-span--main">LÍNEA</span>
+                    <span class="Editorial-span Editorial-span--sub">EDITORIAL</span>
+                </h2>
 
-                    <div class="Editorial-grid">
-                        <div class="Editorial-column">
-                            <p class="Editorial-text"><strong>Libros de la mujer rota</strong> nace como un espacio para
-                                pensar<em>desde la grieta.</em> No como un lugar de reparación, sino como un
-                                <strong>territorio
-                                    donde la fractura habla, incomoda y produce sentido.</strong>
-                            </p>
+                <div class="Editorial-grid">
+                    <div class="Editorial-column">
+                        <p class="Editorial-text"><strong>Libros de la mujer rota</strong> nace como un espacio para
+                            pensar<em>desde la grieta.</em> No como un lugar de reparación, sino como un
+                            <strong>territorio
+                                donde la fractura habla, incomoda y produce sentido.</strong>
+                        </p>
 
-                            <p class="Editorial-text"> El proyecto editorial surge con la intención de reunir escrituras
-                                que
-                                trabajan sobre <em>la experiencia, el cuerpo y la memoria desde una perspectiva
-                                    crítica.</em>
-                                Textos que <strong>no buscan cerrar, sino abrir preguntas.</strong>
-                                Que no ordenan el mundo, sino que lo <strong>desarman.</strong>
-                            </p>
-                        </div>
-
-                        <div class="Editorial-column">
-                            <p class="Editorial-text"> El nombre retoma el eco de La mujer rota, no como homenaje
-                                literal, sino
-                                como desplazamiento:
-                                la figura de “la mujer rota” deja de ser un diagnóstico para convertirse en una posición
-                                desde
-                                la cual <strong>narrar, resistir y reconfigurar.</strong></p>
-
-                            <p class="Editorial-text"> Nuestra línea editorial reúne <em>narrativa, ensayo y escritura
-                                    híbrida</em>
-                                atravesada por el <strong>pensamiento feminista contemporáneo.</strong>
-                                Nos interesan las <em>voces que trabajan desde lo íntimo hacia lo político,</em>
-                                y que entienden la escritura como una forma de intervención.</p>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- GALLERIA DE IMÁGENES -->
-
-                <div class="Gallery">
-                    <div class="Gallery-items">
-
-                        <a href="catalogo.html" class="Gallery-link" title="Imagen de una sombra de una mujer leyendo">
-                            <picture class="Gallery-item">
-                                <source srcset="assets/editorial-gallery/sombra1.webp" type="image/webp">
-                                <img src="assets/editorial-gallery/sombra1.jpg" alt="Image1/jpg" class="Gallery-image"
-                                    loading="lazy">
-                            </picture>
-                        </a>
-
-                        <a href="catalogo.html" class="Gallery-link" title="Imagen de una sombra de una mujer leyendo">
-                            <picture class="Gallery-item">
-                                <source srcset="assets/editorial-gallery/sombra2.webp" type="image/webp">
-                                <img src="assets/editorial-gallery/sombra2.jpg" alt="Image2/jpg" class="Gallery-image"
-                                    loading="lazy">
-                            </picture>
-                        </a>
-
-                        <a href="catalogo.html" class="Gallery-link" title="Imagen de una sombra de una mujer leyendo">
-                            <picture class="Gallery-item">
-                                <source srcset="assets/editorial-gallery/sombra3.webp" type="image/webp">
-                                <img src="assets/editorial-gallery/sombra3.jpg" alt="Image3/jpg" class="Gallery-image"
-                                    loading="lazy">
-                            </picture>
-                        </a>
-
-                        <a href="catalogo.html" class="Gallery-link" title="Imagen de una sombra de una mujer leyendo">
-                            <picture class="Gallery-item Gallery-item--hidden">
-                                <source srcset="assets/editorial-gallery/sombra1.webp" type="image/webp">
-                                <img src="assets/editorial-gallery/sombra1.jpg" alt="Image1/jpg" class="Gallery-image"
-                                    loading="lazy">
-                            </picture>
-                        </a>
-
-                        <a href="catalogo.html" class="Gallery-link" title="Imagen de una sombra de una mujer leyendo">
-                            <picture class="Gallery-item Gallery-item--hidden">
-                                <source srcset="assets/editorial-gallery/sombra2.webp" type="image/webp">
-                                <img src="assets/editorial-gallery/sombra2.jpg" alt="Image2/jpg" class="Gallery-image"
-                                    loading="lazy">
-                            </picture>
-                        </a>
-
-                        <a href="catalogo.html" class="Gallery-link" title="Imagen de una sombra de una mujer leyendo">
-                            <picture class="Gallery-item Gallery-item--hidden">
-                                <source srcset="assets/editorial-gallery/sombra3.webp" type="image/webp">
-                                <img src="assets/editorial-gallery/sombra3.jpg" alt="Image3/jpg" class="Gallery-image"
-                                    loading="lazy">
-                            </picture>
-                        </a>
+                        <p class="Editorial-text"> El proyecto editorial surge con la intención de reunir escrituras
+                            que
+                            trabajan sobre <em>la experiencia, el cuerpo y la memoria desde una perspectiva
+                                crítica.</em>
+                            Textos que <strong>no buscan cerrar, sino abrir preguntas.</strong>
+                            Que no ordenan el mundo, sino que lo <strong>desarman.</strong>
+                        </p>
                     </div>
 
+                    <div class="Editorial-column">
+                        <p class="Editorial-text"> El nombre retoma el eco de La mujer rota, no como homenaje
+                            literal, sino
+                            como desplazamiento:
+                            la figura de “la mujer rota” deja de ser un diagnóstico para convertirse en una posición
+                            desde
+                            la cual <strong>narrar, resistir y reconfigurar.</strong></p>
+
+                        <p class="Editorial-text"> Nuestra línea editorial reúne <em>narrativa, ensayo y escritura
+                                híbrida</em>
+                            atravesada por el <strong>pensamiento feminista contemporáneo.</strong>
+                            Nos interesan las <em>voces que trabajan desde lo íntimo hacia lo político,</em>
+                            y que entienden la escritura como una forma de intervención.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- GALLERIA DE IMÁGENES
+             Descripción: En esta sección utilicé imagenes de referencia de sombras de mujeres leyendo como apoyo visual, las cuales a su vez van vinculadas cada una de ellas al catálogo de todos los libros de la editorial.
+             -->
+
+            <div class="Gallery">
+                <div class="Gallery-items">
+
+                    <a href="catalogo.html" class="Gallery-link" title="Imagen de una sombra de una mujer leyendo">
+                        <picture class="Gallery-item">
+                            <source srcset="assets/editorial-gallery/sombra1.webp" type="image/webp">
+                            <img src="assets/editorial-gallery/sombra1.jpg" alt="Image1/jpg" class="Gallery-image"
+                                loading="lazy">
+                        </picture>
+                    </a>
+
+                    <a href="catalogo.html" class="Gallery-link" title="Imagen de una sombra de una mujer leyendo">
+                        <picture class="Gallery-item">
+                            <source srcset="assets/editorial-gallery/sombra2.webp" type="image/webp">
+                            <img src="assets/editorial-gallery/sombra2.jpg" alt="Image2/jpg" class="Gallery-image"
+                                loading="lazy">
+                        </picture>
+                    </a>
+
+                    <a href="catalogo.html" class="Gallery-link" title="Imagen de una sombra de una mujer leyendo">
+                        <picture class="Gallery-item">
+                            <source srcset="assets/editorial-gallery/sombra3.webp" type="image/webp">
+                            <img src="assets/editorial-gallery/sombra3.jpg" alt="Image3/jpg" class="Gallery-image"
+                                loading="lazy">
+                        </picture>
+                    </a>
+
+                    <a href="catalogo.html" class="Gallery-link" title="Imagen de una sombra de una mujer leyendo">
+                        <picture class="Gallery-item Gallery-item--hidden">
+                            <source srcset="assets/editorial-gallery/sombra1.webp" type="image/webp">
+                            <img src="assets/editorial-gallery/sombra1.jpg" alt="Image1/jpg" class="Gallery-image"
+                                loading="lazy">
+                        </picture>
+                    </a>
+
+                    <a href="catalogo.html" class="Gallery-link" title="Imagen de una sombra de una mujer leyendo">
+                        <picture class="Gallery-item Gallery-item--hidden">
+                            <source srcset="assets/editorial-gallery/sombra2.webp" type="image/webp">
+                            <img src="assets/editorial-gallery/sombra2.jpg" alt="Image2/jpg" class="Gallery-image"
+                                loading="lazy">
+                        </picture>
+                    </a>
+
+                    <a href="catalogo.html" class="Gallery-link" title="Imagen de una sombra de una mujer leyendo">
+                        <picture class="Gallery-item Gallery-item--hidden">
+                            <source srcset="assets/editorial-gallery/sombra3.webp" type="image/webp">
+                            <img src="assets/editorial-gallery/sombra3.jpg" alt="Image3/jpg" class="Gallery-image"
+                                loading="lazy">
+                        </picture>
+                    </a>
                 </div>
 
+            </div>
 
-                <section class="Editorial-wrapper Editorial-wrapper--rev">
+            <!-- LÍNEA EDITORIAL 
+             Descripción: En esta sección está la descripción de sus orígenes y el sentido que quiere transmitir con sus libros.
+             -->
+            <section class="Editorial-wrapper Editorial-wrapper--rev">
 
-                    <div class="Editorial-main Editorial-main--right">
-                        <h2 class="Editorial-main">
-                            <span class="Editorial-span Editorial-span--main">origen y</span>
-                            <span class="Editorial-span Editorial-span--sub">sentido</span>
-                        </h2>
+                <div class="Editorial-main Editorial-main--right">
+                    <h2 class="Editorial-main">
+                        <span class="Editorial-span Editorial-span--main">origen y</span>
+                        <span class="Editorial-span Editorial-span--sub">sentido</span>
+                    </h2>
+                </div>
+
+                <div class="Editorial-grid">
+
+                    <div class="Editorial-column Editorial-column--left">
+
+                        <p class="Editorial-text">Este proyecto no nace de una idea cerrada, sino de una incomodidad
+                            persistente:
+                            <strong>la falta de espacios para escrituras que no encajan, que no responden a formas
+                                estables
+                                ni a discursos tranquilizadores.</strong>
+                        </p>
+
+                        <p class="Editorial-text"> Libros de la mujer rota se construye desde esa fisura.
+                            <em>Desde textos que se sitúan en los bordes: entre géneros, entre experiencias, entre
+                                lenguajes.</em>
+                        </p>
+
                     </div>
 
-                    <div class="Editorial-grid">
+                    <div class="Editorial-column Editorial-column--right">
 
-                        <div class="Editorial-column Editorial-column--left">
+                        <p class="Editorial-text"> La “mujer rota”, en diálogo con La mujer rota, deja de ser una
+                            figura
+                            pasiva para convertirse en un punto de partida.
+                            <em>No es aquello que se quiebra, sino aquello que, al quebrarse, revela
+                                estructuras.</em>
+                        </p>
 
-                            <p class="Editorial-text">Este proyecto no nace de una idea cerrada, sino de una incomodidad
-                                persistente:
-                                <strong>la falta de espacios para escrituras que no encajan, que no responden a formas
-                                    estables
-                                    ni a discursos tranquilizadores.</strong>
-                            </p>
-
-                            <p class="Editorial-text"> Libros de la mujer rota se construye desde esa fisura.
-                                <em>Desde textos que se sitúan en los bordes: entre géneros, entre experiencias, entre
-                                    lenguajes.</em>
-                            </p>
-
-                        </div>
-
-                        <div class="Editorial-column Editorial-column--right">
-
-                            <p class="Editorial-text"> La “mujer rota”, en diálogo con La mujer rota, deja de ser una
-                                figura
-                                pasiva para convertirse en un punto de partida.
-                                <em>No es aquello que se quiebra, sino aquello que, al quebrarse, revela
-                                    estructuras.</em>
-                            </p>
-
-                            <p class="Editorial-text">La editorial trabaja con
-                                <strong>narrativa, ensayo y formas experimentales que exploran el cuerpo, la identidad y
-                                    la
-                                    violencia,</strong>
-                                pero también la resistencia y la reescritura de lo propio.
-                            </p>
-                        </div>
+                        <p class="Editorial-text">La editorial trabaja con
+                            <strong>narrativa, ensayo y formas experimentales que exploran el cuerpo, la identidad y
+                                la
+                                violencia,</strong>
+                            pero también la resistencia y la reescritura de lo propio.
+                        </p>
                     </div>
+                </div>
 
-                    <span class="Editorial-phase">Aquí, publicar es tomar posición.</span>
-                </section>
+                <span class="Editorial-phase">Aquí, publicar es tomar posición.</span>
+            </section>
         </div>
 
 
-
-
-          <!--Todos los asides juntos al final del main -->
+       <!--ASIDES
+        Descripción:En estas secciones se encuentra el codigo del carrito de compra y Wishlist.
+        -->
         <!-- FLOATING ACTIONS // aside -->
         <aside class="Shop-actions" aria-label="Purchase actions">
 
@@ -282,8 +297,10 @@
 
         </aside>
 
-        <!-- USO DE LA IA PARA CARRITO DE COMPRAS -->
-
+        <!-- USO DE LA IA  -->
+        <!-- CARRITO DE COMPRAS 
+         Descripción: En el carrito se van agregando los libros elegidos en el catálogo.
+         -->
         <aside class="CartPanel" id="cartPanel">
 
             <header class="CartPanel-header">
@@ -306,7 +323,10 @@
 
         </aside>
 
-        <!-- USO DE LA IA PARA WISHLIST -->
+        <!-- USO DE LA IA  -->
+        <!-- WISHLIST
+        Descripción: En esta sección se van guardando los libros de interes y directamente desde acá se pueden agregar al carrito de compra.
+        -->
         <aside class="WishlistPanel" id="wishlistPanel">
 
             <header class="WishlistPanel-header">
@@ -316,9 +336,12 @@
 
             <div class="WishlistPanel-content" id="wishlistContent"></div>
         </aside>
+
     </main>
 
-    <!-- Footer -->
+    <!-- FOOTER
+     Descripción: En esta sección se muestran las RRSS que tiene la editorial y mail para contactarnos
+     -->
     <footer class="Footer">
         <div class="Footer-info">
             <ul class="Footer-ul">
@@ -378,7 +401,6 @@
             </a>
         </div>
     </footer>
-
 
 </body>
 
