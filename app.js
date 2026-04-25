@@ -25,6 +25,7 @@ const Shop = (() => {
 		cartTotal: document.querySelector("#cartTotal"),
 		goCheckout: document.querySelector("#goCheckout"),
 		emptyCartMessage: document.querySelector("#emptyCartMessage"),
+		wishlistEmptyMessage: document.querySelector("#wishlistEmptyMessage"),
 		cartIcons: document.querySelectorAll(".Shop-actions-item--cart"),
 		wishlistIcons: document.querySelectorAll(".Shop-actions-item--wishlist"),
 		cartClose: document.querySelector(".CartPanel-close"),
@@ -98,7 +99,27 @@ const Shop = (() => {
 			return;
 		}
 
+		if (!dom.wishlistEmptyMessage && dom.wishlistContent.parentElement) {
+			const emptyMessage = document.createElement("p");
+			emptyMessage.id = "wishlistEmptyMessage";
+			emptyMessage.className = "CartEmpty Wishlist-empty";
+			emptyMessage.textContent = "Tu wishlist está vacía ):";
+			dom.wishlistContent.insertAdjacentElement("afterend", emptyMessage);
+			dom.wishlistEmptyMessage = emptyMessage;
+		}
+
 		dom.wishlistContent.innerHTML = "";
+
+		if (state.wishlist.length === 0) {
+			if (dom.wishlistEmptyMessage) {
+				dom.wishlistEmptyMessage.style.display = "block";
+			}
+			return;
+		}
+
+		if (dom.wishlistEmptyMessage) {
+			dom.wishlistEmptyMessage.style.display = "none";
+		}
 
 		state.wishlist.forEach((item, index) => {
 			dom.wishlistContent.innerHTML += `
@@ -110,7 +131,8 @@ const Shop = (() => {
 						<p>${item.author}</p>
 					</div>
 
-					<button onclick="removeWishlistItem(${index})">×</button>
+					<button class="WishlistItem-add" data-index="${index}" type="button">Añadir al carrito</button>
+					<button class="WishlistItem-remove" onclick="removeWishlistItem(${index})" type="button">×</button>
 				</div>
 			`;
 		});
@@ -183,6 +205,23 @@ const Shop = (() => {
 				}
 
 				removeCartItem(Number(removeButton.dataset.index));
+			});
+		}
+
+		if (dom.wishlistContent) {
+			dom.wishlistContent.addEventListener("click", (event) => {
+				const addButton = event.target.closest(".WishlistItem-add");
+				if (!addButton) {
+					return;
+				}
+
+				const index = Number(addButton.dataset.index);
+				const item = state.wishlist[index];
+				if (!item) {
+					return;
+				}
+
+				addToCart(item);
 			});
 		}
 
