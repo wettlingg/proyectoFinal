@@ -107,6 +107,23 @@ closeButton.addEventListener(`click`, () => {
     lightbox.classList.remove(`isActive`)
 })
 
+
+// CERRAR CON TECLA ESC
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && lightbox.classList.contains('isActive')) {
+        lightbox.classList.remove('isActive')
+    }
+})
+
+// CERRAR HACIENDO CLICK FUERA
+lightbox.addEventListener('click', (e) => {
+    if (e.target.classList.contains('Lightbox-overlay')) {
+        lightbox.classList.remove('isActive')
+    }
+})
+
+
+
 //---------------------------------------------------------------------------------------------
 //CARRITO DE COMPRAS Y WISHLIST GLOBAL
 

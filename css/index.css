@@ -2170,6 +2170,7 @@ body {
     text-transform: uppercase;
     padding: 20px;
     display: none;
+    hyphens: none;
 
     text-align: center;
 
