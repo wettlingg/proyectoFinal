@@ -22,62 +22,61 @@
 
 </head>
 
-<!-- HEADER -->
+    <!-- HEADER -->
+    <header class="Header">
 
-<header class="Header">
+        <button class="Header-toggle" aria-label="Abrir menú">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="Header-icon"
+                viewBox="0 0 16 16">
+                <path fill-rule="evenodd"
+                    d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5" />
+            </svg>
+        </button>
 
-    <button class="Header-toggle" aria-label="Abrir menú">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="Header-icon"
-            viewBox="0 0 16 16">
-            <path fill-rule="evenodd"
-                d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5" />
-        </svg>
+        <h1 class="Header-logo">
+            <a href="index.html" class="Header-link" title="Ir al inicio">
+                <img src="assets/logo.svg" alt="Libros de la mujer rota" class="Header-img">
+            </a>
+        </h1>
+        <!-- Menu principal  -->
+        <nav class="Header-nav" aria-label="Principal">
+            <ul class="Header-list">
 
-    </button>
+                <li class="Header-item">
+                    <a href="catalogo.html" class="Header-link Header-link--menu" title="Ver catalogo">catÁlogo</a>
+                </li>
 
-    <h1 class="Header-logo">
-        <a href="index.html" class="Header-link">
-            <img src="assets/logo.svg" alt="Libros de la mujer rota" class="Header-img">
-        </a>
-    </h1>
+                <li class="Header-item">
+                    <a href="nosotrxs.html" class="Header-link Header-link--menu" title="Ver nosotrxs">nosotrXs</a>
+                </li>
 
-    <nav class="Header-nav" aria-label="Principal">
-        <ul class="Header-list">
+                <li class="Header-item">
+                    <a href="editorial.html" class="Header-link Header-link--menu" title="Ver editorial">editoRial</a>
+                </li>
+            </ul>
+        </nav>
 
-            <li class="Header-item">
-                <a href="catalogo.html" class="Header-link Header-link--menu">catÁlogo</a>
-            </li>
+        <!-- Submenu responsive -->
+        <nav class="Header-sub" id="mobile-menu" aria-label="Mobile menu">
+            <ul class="Header-subList">
 
-            <li class="Header-item">
-                <a href="nosotrxs.html" class="Header-link Header-link--menu">nosotrXs</a>
-            </li>
+                <li class="Header-subItem">
+                    <a href="catalogo.html" class="Header-subLink" title="Ver submenu catalogo">catÁlogo</a>
+                </li>
 
-            <li class="Header-item">
-                <a href="editorial.html" class="Header-link Header-link--menu">editoRial</a>
-            </li>
-        </ul>
-    </nav>
+                <li class="Header-subItem">
+                    <a href="nosotrxs.html" class="Header-subLink" title="Ver submenu nosotrxs">nosotrXs</a>
+                </li>
+
+                <li class="Header-subItem">
+                    <a href="editorial.html" class="Header-subLink" title="Ver submenu editorial">editoRial</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
 
 
-    <nav class="Header-sub" id="mobile-menu" aria-label="Mobile menu">
-        <ul class="Header-subList">
-
-            <li class="Header-subItem">
-                <a href="catalogo.html" class="Header-subLink">catÁlogo</a>
-            </li>
-
-            <li class="Header-subItem">
-                <a href="nosotrxs.html" class="Header-subLink">nosotrXs</a>
-            </li>
-
-            <li class="Header-subItem">
-                <a href="editorial.html" class="Header-subLink">editoRial</a>
-            </li>
-        </ul>
-    </nav>
-
-</header>
-
+    
 <main>
 
     <!-- FLOATING ACTIONS // aside -->
@@ -144,24 +143,30 @@
             </h2>
 
             <div class="Editorial-grid">
-                <div class="Editorial-p">
-                    <p class="Editorial-p">Libros de la mujer rota nace como un espacio para pensar desde la grieta. No
-                        como un lugar de reparación, sino como un territorio donde la fractura habla, incomoda y produce
-                        sentido.</p>
-                    <p class="Editorial-p">El proyecto editorial surge con la intención de reunir escrituras que
-                        trabajan sobre la experiencia, el cuerpo y la memoria desde una perspectiva crítica. Textos que
-                        no buscan cerrar, sino abrir preguntas. Que no ordenan el mundo, sino que lo desarman.</p>
+                <div class="Editorial-column">
+                    <p class="Editorial-text"><strong>Libros de la mujer rota</strong> nace como un espacio para
+                        pensar<em>desde la grieta.</em> No como un lugar de reparación, sino como un <strong>territorio
+                            donde la fractura habla, incomoda y produce sentido.</strong>
+                    </p>
+
+                    <p class="Editorial-text"> El proyecto editorial surge con la intención de reunir escrituras que
+                        trabajan sobre <em>la experiencia, el cuerpo y la memoria desde una perspectiva crítica.</em>
+                        Textos que <strong>no buscan cerrar, sino abrir preguntas.</strong>
+                        Que no ordenan el mundo, sino que lo <strong>desarman.</strong>
+                    </p>
                 </div>
 
-                <div class="Editorial-p">
-                    <p class="Editorial-p">El nombre retoma el eco de La mujer rota,
-                        no como homenaje literal, sino como desplazamiento: la figura de “la mujer rota” deja de ser un
-                        diagnóstico para convertirse en una posición desde la cual narrar, resistir y reconfigurar.
-                    </p>
-                    <p class="Editorial-p">Nuestra línea editorial reúne narrativa, ensayo y escritura híbrida
-                        atravesada por el pensamiento feminista contemporáneo. Nos interesan las voces que trabajan
-                        desde lo íntimo hacia lo político, y que entienden la escritura como una forma de intervención.
-                    </p>
+                <div class="Editorial-column">
+                    <p class="Editorial-text"> El nombre retoma el eco de La mujer rota, no como homenaje literal, sino
+                        como desplazamiento:
+                        la figura de “la mujer rota” deja de ser un diagnóstico para convertirse en una posición desde
+                        la cual <strong>narrar, resistir y reconfigurar.</strong></p>
+
+                    <p class="Editorial-text"> Nuestra línea editorial reúne <em>narrativa, ensayo y escritura
+                            híbrida</em>
+                        atravesada por el <strong>pensamiento feminista contemporáneo.</strong>
+                        Nos interesan las <em>voces que trabajan desde lo íntimo hacia lo político,</em>
+                        y que entienden la escritura como una forma de intervención.</p>
                 </div>
             </div>
         </section>
@@ -231,27 +236,32 @@
 
             <div class="Editorial-grid">
 
-                <div class="Editorial-p Editorial-p--left">
+                <div class="Editorial-column Editorial-column--left">
 
-                    <p class="Editorial-p">Este proyecto no nace de una idea cerrada, sino de una incomodidad
-                        persistente: la falta de espacios para escrituras que no encajan, que no responden a formas
-                        estables ni a discursos tranquilizadores.</p>
+                    <p class="Editorial-text">Este proyecto no nace de una idea cerrada, sino de una incomodidad
+                        persistente:
+                        <strong>la falta de espacios para escrituras que no encajan, que no responden a formas estables
+                            ni a discursos tranquilizadores.</strong>
+                    </p>
 
-                    <p class="Editorial-p">Libros de la mujer rota se construye desde esa fisura. Desde textos que se
-                        sitúan en los bordes: entre géneros, entre experiencias, entre lenguajes.</p>
+                    <p class="Editorial-text"> Libros de la mujer rota se construye desde esa fisura.
+                        <em>Desde textos que se sitúan en los bordes: entre géneros, entre experiencias, entre
+                            lenguajes.</em>
+                    </p>
 
                 </div>
 
-                <div class="Editorial-p Editorial-p--right">
+                <div class="Editorial-column Editorial-column--right">
 
-                    <p class="Editorial-p">La “mujer rota”, en diálogo con La mujer rota, deja de ser una figura pasiva
-                        para convertirse en un punto de partida. No es aquello que se quiebra, sino aquello que, al
-                        quebrarse, revela estructuras.
+                    <p class="Editorial-text"> La “mujer rota”, en diálogo con La mujer rota, deja de ser una figura
+                        pasiva para convertirse en un punto de partida.
+                        <em>No es aquello que se quiebra, sino aquello que, al quebrarse, revela estructuras.</em>
                     </p>
 
-                    <p class="Editorial-p">La editorial trabaja con narrativa, ensayo y formas experimentales que
-                        exploran el cuerpo, la identidad y la violencia, pero también la resistencia y la reescritura de
-                        lo propio.
+                    <p class="Editorial-text">La editorial trabaja con
+                        <strong>narrativa, ensayo y formas experimentales que exploran el cuerpo, la identidad y la
+                            violencia,</strong>
+                        pero también la resistencia y la reescritura de lo propio.
                     </p>
                 </div>
             </div>

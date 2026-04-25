@@ -24,7 +24,7 @@ button.addEventListener('click', () => {
 //Cuando hago click en .Identity-btn
   // .Identity-text LE TOGGLE CLASS isActive
 
-const items = document.querySelectorAll(".Identity-subtn");
+const items = document.querySelectorAll(".Identity-item");
 
 console.log(items)
 

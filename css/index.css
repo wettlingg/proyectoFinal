@@ -120,12 +120,11 @@ body {
     min-height: 100vh;
     hyphens: auto;
     font-smooth: always;
-    background-color: #F2F2F2;
+    background-color: var(--color-tertiary);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     overflow-x: hidden;
 }
-
 
 /* ------------------ */
 /* Header */
@@ -333,24 +332,29 @@ body {
     justify-content: center;
     align-items: start;
 }
-
 .Hero-tagline {
     color: var(--color-secondary);
     font-size: clamp(1.6rem, 3vw, 5rem);
 
     transition: all .3s ease;
 }
-
+.Hero-tagline strong{
+    font-weight: 700;
+}
 .Hero-tagline:hover {
     letter-spacing: 5px;
     font-weight: 600;
 }
-
+.Hero-tagline strong:hover{
+    font-weight: 800;
+}
 .Hero-title {}
-
+.Hero-span{}
 .Hero-logo {
     width: clamp(250px, 50vw, 1000px);
 }
+
+
 
 /* ------------------ */
 /* LOGO */
@@ -418,7 +422,7 @@ body {
     position: relative;
 }
 
-.Identity-subtn {
+.Identity-item {
     width: 100%;
     max-width: 1200px;
     background-color: var(--color-tertiary);
@@ -468,10 +472,15 @@ body {
 
     font-weight: 500;
     line-height: 1.6;
+    letter-spacing: 1px;
 
     transition: all .6s ease;
     overflow: hidden;
 
+}
+
+.Identity-text--0 strong{
+    font-weight: 700;
 }
 
 .Identity-text--0 {
@@ -508,7 +517,7 @@ body {
 
     text-transform: uppercase;
     font-size: clamp(1.5rem, 3vw, 2.5rem);
-    font-weight: 500;
+    font-weight: 400;
     color: var(--color-tertiary);
     line-height: 1.2;
 
@@ -517,6 +526,12 @@ body {
     align-items: center;
 
     text-align: center;
+}
+
+.Bestseller-title strong{
+    font-weight: 500;
+    font-size: 5.5rem;
+    margin: 0 1rem 0;
 }
 
 .Bestseller-grid {
@@ -599,6 +614,7 @@ body {
     }
 }
 
+
 /* ------------------ */
 /* GALERIA DE CITAS */
 
@@ -618,13 +634,19 @@ body {
     text-transform: uppercase;
 
     font-size: clamp(1.5rem, 3vw, 2.5rem);
-    font-weight: 500;
+    font-weight: 400;
 
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
 
+}
+
+.Quote-title strong{
+    margin: 0 1rem 0;
+    font-size: 4rem;
+    font-weight: 500;
 }
 
 .Quotes-grid {
@@ -652,6 +674,12 @@ body {
 
     position: relative;
     transition: transform 0.3s ease;
+}
+
+@media(max-width:600px){
+    .Quote-title strong{
+        font-size: 3.5rem;
+    }
 }
 
 /* USO DE IA */
@@ -1860,13 +1888,13 @@ body {
 .Editorial-span {}
 
 .Editorial-span--main {
-    font-size: clamp(2rem, 5vw, 7rem);
+    font-size: clamp(2rem, 5vw, 5rem);
     margin-right: 1rem;
 }
 
 .Editorial-span--sub {
     color: var(--color-secondary);
-    font-size: clamp(2rem, 5vw, 7rem);
+    font-size: clamp(2rem, 5vw, 5rem);
 }
 
 .Editorial-span--main:hover {
@@ -1888,7 +1916,7 @@ body {
     padding: 1rem;
 }
 
-.Editorial-p {
+.Editorial-text {
     margin: 0 0 1rem;
 
     font-size: clamp(1rem, 3vw, 1.2rem);
@@ -1897,6 +1925,16 @@ body {
     hyphens: none;
     text-align: center;
     line-height: 1.2;
+}
+
+
+.Editorial-text strong {
+    font-weight: 500;
+}
+
+.Editorial-text em {
+    font-style: italic;
+    opacity: 0.9;
 }
 
 /* ------------------ */
