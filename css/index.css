@@ -441,13 +441,14 @@ body {
     width: 100%;
     padding: 1rem;
 
-    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-size: clamp(1.3rem, 3vw, 2rem);
     font-weight: 800;
     text-transform: uppercase;
     color: var(--color-tertiary);
 
     text-align: center;
     cursor: pointer;
+    hyphens: none;
 
     background-color: var(--color-secondary);
     transition: all .6s ease;
@@ -506,9 +507,10 @@ body {
     margin: 0 0 1rem;
 
     text-transform: uppercase;
-    font-size: clamp(2rem, 3vw, 2.5rem);
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
     font-weight: 500;
     color: var(--color-tertiary);
+    line-height: 1.2;
 
     display: flex;
     justify-content: center;
@@ -615,7 +617,7 @@ body {
     color: var(--color-tertiary);
     text-transform: uppercase;
 
-    font-size: clamp(2rem, 3vw, 2.5rem);
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
     font-weight: 500;
 
     display: flex;
@@ -2255,6 +2257,8 @@ body {
 
 
 
+
+
 /* ------------------ */
 /* WISHLIST*/
 
@@ -2382,6 +2386,24 @@ body {
         min-height: 90vh;
     }
 }
+
+/* ------------------------------------------------ */
+.CartPanel-content,
+.WishlistPanel-content {
+    flex: 1;
+    overflow-y: auto;
+    min-height: 0;
+
+    padding: 1rem;
+}
+
+.CartPanel-footer,
+.WishlistPanel-footer {
+    flex-shrink: 0;
+}
+
+/* ------------------------------------------------ */
+
 
 /* ------------------ */
 /* CHECK OUT PAGE */
