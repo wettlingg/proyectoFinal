@@ -332,24 +332,31 @@ body {
     justify-content: center;
     align-items: start;
 }
+
 .Hero-tagline {
     color: var(--color-secondary);
     font-size: clamp(1.6rem, 3vw, 5rem);
 
     transition: all .3s ease;
 }
-.Hero-tagline strong{
+
+.Hero-tagline strong {
     font-weight: 700;
 }
+
 .Hero-tagline:hover {
     letter-spacing: 5px;
     font-weight: 600;
 }
-.Hero-tagline strong:hover{
+
+.Hero-tagline strong:hover {
     font-weight: 800;
 }
+
 .Hero-title {}
-.Hero-span{}
+
+.Hero-span {}
+
 .Hero-logo {
     width: clamp(250px, 50vw, 1000px);
 }
@@ -479,7 +486,7 @@ body {
 
 }
 
-.Identity-text--0 strong{
+.Identity-text--0 strong {
     font-weight: 700;
 }
 
@@ -528,7 +535,7 @@ body {
     text-align: center;
 }
 
-.Bestseller-title strong{
+.Bestseller-title strong {
     font-weight: 500;
     font-size: 5.5rem;
     margin: 0 1rem 0;
@@ -643,7 +650,7 @@ body {
 
 }
 
-.Quote-title strong{
+.Quote-title strong {
     margin: 0 1rem 0;
     font-size: 4rem;
     font-weight: 500;
@@ -676,8 +683,8 @@ body {
     transition: transform 0.3s ease;
 }
 
-@media(max-width:600px){
-    .Quote-title strong{
+@media(max-width:600px) {
+    .Quote-title strong {
         font-size: 3.5rem;
     }
 }
@@ -1722,9 +1729,10 @@ body {
 
 .Author-img {
     width: 100%;
-    min-height: 100%;
+    height: 100%;
     object-fit: cover;
     border-radius: 20px;
+    display: block;
 }
 
 .Author-back {
