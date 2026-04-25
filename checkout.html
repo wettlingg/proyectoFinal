@@ -105,21 +105,20 @@
 
                 <h3 class="Checkout-formTitle" id="formTitle">Datos de envío</h3>
 
-                <form class="Checkout-form" id="checkoutForm">
+                <form class="Checkout-form" id="checkoutForm" action="#" method="post">
 
                     <fieldset class="Checkout-fildset">
                         <legend class="Checkout-legent">Información personal</legend>
 
                         <div class="Checkout-field">
                             <label for="name" class="Checkout-label">Nombre completo</label>
-                            <input type="text" class="Checkout-input" placeholder="Nombre completo" name="name"
-                                required>
+                            <input id="name" name="name" type="text" class="Checkout-input" placeholder="Nombre completo"required>
                         </div>
 
 
                         <div class="Checkout-field">
                             <label for="email" class="Checkout-label">Email</label>
-                            <input type="email" class="Checkout-input" name="email" required>
+                            <input id="email" name="email" type="email" class="Checkout-input" name="email" required>
                         </div>
                     </fieldset>
 
