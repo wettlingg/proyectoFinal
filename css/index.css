@@ -120,14 +120,32 @@ body {
     min-height: 100vh;
     hyphens: auto;
     font-smooth: always;
-    background-color:#fcfbf8;
+    background-color: #fcfbf8;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     overflow-x: hidden;
 }
 
-/* ------------------ */
-/* Header */
+/* ---------- Header ---------- */
+/* Descripción: Estilos para la cabecera de la página web.
+ * Estructura: 
+              - Header
+              - Header-icon
+              - Header-toggle
+              - Header-logo
+              - Header-img 
+--------- Header Menu
+              - Header-nav
+              - Header-list
+              - Header-item
+              - Header-link
+--------- Header SubMenu
+              - Header-sub
+              - Header-subList
+              - Header-SubItem
+              - Header-SubLink
+--------- Responsive @media()
+*/
 
 .Header {
     width: 100%;
@@ -181,7 +199,6 @@ body {
     /* object-fit: contain; */
 }
 
-/* ------------------ */
 /* Header menu */
 
 .Header-nav {
@@ -217,11 +234,8 @@ body {
     font-size: 1.2rem;
     font-weight: 600;
     letter-spacing: 2px;
-
 }
 
-
-/* ------------------ */
 /* Header submenu */
 
 .Header-sub {
@@ -266,14 +280,16 @@ body {
 }
 
 .Header-subLink:hover {
-    color: var(--color-tertiary);
-    background-color: var(--color-secondary);
-
     border-radius: 10px;
     padding: 1rem;
+
+    color: var(--color-tertiary);
+    background-color: var(--color-secondary);
 }
 
-/* RESPONSIVE */
+/* RESPONSIVE 
+Descripción: Responsive del header
+*/
 
 @media(max-width:900px) {
     .Header-toggle {
@@ -284,17 +300,27 @@ body {
         display: none;
     }
 }
-
 @media(max-width:600px) {
     .Header-logo {
         max-width: 200px;
     }
 
 }
+/* ---------- Header ---------- */
 
-/* ------------------ */
-/* HERO */
 
+/* ---------- Hero ---------- */
+/* Descripción: Estilos para primera sección de entrada a la web.
+ * Estructura: 
+              - Hero
+              - Hero-content
+              - Hero-media
+              - Hero-img
+              - Hero-text 
+              - Hero-tagline
+              - Hero-logo
+--------- Responsive @media()
+*/
 .Hero {
     width: 100%;
     min-height: 90vh;
@@ -302,26 +328,22 @@ body {
     padding: 80px 0 0 0;
     position: relative;
 }
-
 .Hero-content {
     width: 100%;
     min-height: 95vh;
     display: grid;
     grid-template-columns: 1fr 1.5fr;
 }
-
 .Hero-media {
     width: 100%;
     min-height: 100%;
     overflow: hidden;
 }
-
 .Hero-img {
     width: 100%;
     min-height: 100%;
     object-fit: cover;
 }
-
 .Hero-text {
     background-color: var(--color-tertiary);
 
@@ -332,35 +354,28 @@ body {
     justify-content: center;
     align-items: start;
 }
-
 .Hero-tagline {
     color: var(--color-secondary);
     font-size: clamp(1.6rem, 3vw, 5rem);
 
     transition: all .3s ease;
 }
-
 .Hero-tagline strong {
     font-weight: 700;
 }
-
 .Hero-tagline:hover {
     letter-spacing: 5px;
     font-weight: 600;
 }
-
 .Hero-tagline strong:hover {
     font-weight: 800;
 }
-
-.Hero-title {}
-
-.Hero-span {}
-
 .Hero-logo {
     width: clamp(250px, 50vw, 1000px);
 }
-
+/* RESPONSIVE 
+Descripción: Responsive de Hero
+*/
 @media (max-width: 600px) {
 
     .Hero-content {
@@ -370,12 +385,12 @@ body {
 
     .Hero-text {
         order: 1;
-        padding-bottom: 1rem; 
+        padding-bottom: 1rem;
     }
 
     .Hero-media {
         order: 2;
-        min-height: 30vh; 
+        min-height: 30vh;
     }
 
     .Hero-img {
@@ -384,29 +399,34 @@ body {
         object-fit: cover;
     }
 }
+/* ---------- Hero ---------- */
 
 
-/* ------------------ */
-/* LOGO */
-
+/* ---------- Logo Infinito ---------- */
+/* Descripción: Estilos para la sección de carrousel con el logo infinito.
+ * Estructura: 
+              - Logo
+              - Logo-svg
+              - Logo-trackWrapper
+              - Logo-track
+              - Logo-item
+--------- Responsive @media()
+*/
 .Logo {
     width: 100%;
     min-height: 5vh;
     background-color: var(--color-main);
     color: var(--color-tertiary);
 }
-
 .Logo-svg {
     width: clamp(80px, 50vw, 300px);
     color: var(--color-tertiary);
     transition: color 0.3s ease;
 }
-
 .Logo-trackWrapper {
     width: 100%;
     overflow: hidden;
 }
-
 .Logo-track {
     width: 300%;
     margin: 0 0 1rem;
@@ -417,30 +437,37 @@ body {
 
     animation: slideLeft 15s linear infinite;
 }
-
 .Logo-item {
     margin: 1rem 0 0;
     position: relative;
 }
-
-
+/* RESPONSIVE 
+Descripción: Responsive de Logo Infinito
+*/
 @media(max-width:600px) {
     .Logo-svg {
         width: clamp(80px, 40vw, 300px);
     }
 }
-
-
 @media(max-width:600px) {
     .Hero-main {
         min-height: 50vh;
     }
 }
+/* ---------- Logo Infinito ---------- */
 
 
-
-/* ------------------ */
-/* IDENTITY */
+/* ---------- Identidad ---------- */
+/* Descripción: Estilos para la sección de Identity.
+ * Estructura: 
+              - Identity
+              - Identity-item
+              - Identity-btn
+              - Identity-text
+              - Identity-text--0
+              - Identity-text--1
+              - Identity-text--2
+*/
 .Identity {
     width: 100%;
     padding: 3rem;
@@ -451,7 +478,6 @@ body {
 
     position: relative;
 }
-
 .Identity-item {
     width: 100%;
     max-width: 1200px;
@@ -470,7 +496,6 @@ body {
     text-align: center;
 
 }
-
 .Identity-btn {
     width: 100%;
     padding: 1rem;
@@ -487,16 +512,13 @@ body {
     background-color: var(--color-secondary);
     transition: all .6s ease;
 }
-
 .Identity-btn:hover {
     letter-spacing: 5px;
     background-color: var(--color-main);
 }
-
 .Identity-btn:active {
     transition: all .3s ease;
 }
-
 .Identity-text {
     margin: 1rem 3rem 1rem 3rem;
 
@@ -508,36 +530,40 @@ body {
     overflow: hidden;
 
 }
-
 .Identity-text--0 strong {
     font-weight: 700;
 }
-
 .Identity-text--0 {
     height: 0;
 }
-
 .Identity-text--1 {
     height: 0;
 }
-
 .Identity-text--2 {
     height: 0;
 }
-
 .isActive {
     height: auto;
 }
+/* ---------- Identidad ---------- */
 
-
-/* ------------------ */
-/* BESTSELLER */
-
+/* ---------- Bestseller ---------- */
+/* Descripción: Estilos para la sección de Bestseller.
+ * Estructura: 
+              - Bestseller
+              - Bestseller-title
+              - Bestseller-grid
+              - Bestseller-img
+              - Bestseller-info
+              - Bestseller-book
+              - Bestseller-book
+              - Bestseller-author
+--------- Responsive @media()
+*/
 .Bestseller {
     width: 100%;
     background-color: var(--color-secondary);
 }
-
 .Bestseller-title {
     min-height: 15vh;
     background-color: var(--color-main);
@@ -557,13 +583,11 @@ body {
 
     text-align: center;
 }
-
 .Bestseller-title strong {
     font-weight: 500;
     font-size: 5.5rem;
     margin: 0 1rem 0;
 }
-
 .Bestseller-grid {
     width: 100%;
     max-width: 1300px;
@@ -575,9 +599,6 @@ body {
     grid-template-columns: repeat(5, 1fr);
     gap: 3rem;
 }
-
-.Bestseller-item {}
-
 .Bestseller-img {
     width: 100%;
     max-height: fit-content;
@@ -590,11 +611,9 @@ body {
 
     transition: all .3s ease;
 }
-
 .Bestseller-img:hover {
     transform: scale(.95);
 }
-
 .Bestseller-info {
     width: 100%;
     min-height: 100px;
@@ -611,12 +630,10 @@ body {
     text-align: center;
     color: var(--color-tertiary);
 }
-
 .Bestseller-info:hover {
     background-color: var(--color-tertiary);
     color: var(--color-main);
 }
-
 .Bestseller-book {
     margin-bottom: .6rem;
 
@@ -624,18 +641,18 @@ body {
     font-weight: 500;
     line-height: 1.2;
 }
-
 .Bestseller-author {
     font-size: .8rem;
 }
-
+/* RESPONSIVE 
+Descripción: Responsive de Bestseller
+*/
 @media(max-width:1200px) {
     .Bestseller-grid {
         max-width: 600px;
         grid-template-columns: repeat(2, 1fr);
     }
 }
-
 @media(max-width:900px) {
     .Bestseller-grid {
         width: 90%;
@@ -643,16 +660,24 @@ body {
         grid-template-columns: 1fr;
     }
 }
+/* ---------- Bestseller ---------- */
 
 
-/* ------------------ */
-/* GALERIA DE CITAS */
-
+/* ---------- Galería de Citas ---------- */
+/* Descripción: Estilos para la sección de Bestseller.
+ * Estructura: 
+              - Quotes
+              - Quotes-title
+              - Quotes-grid
+              - Quote-book
+              - Quote-text
+              - Quote-author
+--------- Responsive @media()
+*/
 .Quotes {
     width: 100%;
     background-color: var(--color-secondary);
 }
-
 .Quote-title {
     width: 100%;
     min-height: 15vh;
@@ -672,13 +697,11 @@ body {
     text-align: center;
 
 }
-
 .Quote-title strong {
     margin: 0 1rem 0;
     font-size: 4rem;
     font-weight: 500;
 }
-
 .Quotes-grid {
     width: 100%;
 
@@ -688,7 +711,9 @@ body {
     grid-template-columns: repeat(3, 1fr);
 
 }
-
+/* Quote-book: 
+/* USO DE IA */
+/* Usé IA para simular el gradiente de un libro */
 .Quote-book {
     width: 100%;
     max-width: 300px;
@@ -705,16 +730,6 @@ body {
     position: relative;
     transition: transform 0.3s ease;
 }
-
-@media(max-width:600px) {
-    .Quote-title strong {
-        font-size: 3.5rem;
-    }
-}
-
-/* USO DE IA */
-/* Usé IA para simular el gradiente de un libro */
-
 .Quote-book::before {
     content: "";
     position: absolute;
@@ -733,11 +748,9 @@ body {
 
     pointer-events: none;
 }
-
 .Quote-book:hover {
     transform: scale(1.05);
 }
-
 .Quote-text {
     width: 100%;
 
@@ -754,12 +767,10 @@ body {
     box-shadow: inset -10px 0 15px rgba(0, 0, 0, 0.1);
 
 }
-
 .Quote-text:hover {
     background-color: var(--color-main);
     color: var(--color-tertiary);
 }
-
 .Quote-author {
     width: 100%;
     padding-left: 1.5rem;
@@ -776,17 +787,17 @@ body {
 
     box-shadow: inset 10px 0 15px rgba(0, 0, 0, 0.1);
 }
-
 .Quote-author:hover {
     background-color: var(--color-main);
     color: var(--color-tertiary);
 }
-
+/* RESPONSIVE 
+Descripción: Responsive de Quote
+*/
 @media(max-width:1050px) {
     .Quotes-grid {
         grid-template-columns: 1fr;
     }
-
     .Quote-book {
         width: 90%;
         max-width: 300px;
@@ -794,11 +805,25 @@ body {
         margin: 1rem auto;
     }
 }
+@media(max-width:600px) {
+    .Quote-title strong {
+        font-size: 3.5rem;
+    }
+}
+/* ---------- Galería de Citas ---------- */
 
 
-/* ------------------ */
-/* NEWSLETTER */
-
+/* ---------- Newsletter ---------- */
+/* Descripción: Estilos para la sección de Newsletter.
+ * Estructura: 
+              - Newsletter
+              - Newsletter-container
+              - Newsletter-title
+              - Newsletter-text
+              - Newsletter-form
+              - Newsletter-button
+--------- Responsive @media()
+*/
 .Newsletter {
     width: 100%;
     min-height: 40vh;
@@ -810,7 +835,6 @@ body {
     align-items: center;
     justify-content: center;
 }
-
 .Newsletter-container {
     width: 100%;
     max-width: 600px;
@@ -818,7 +842,6 @@ body {
     text-align: center;
     color: var(--color-tertiary);
 }
-
 .Newsletter-title {
     margin: 0 0 1rem;
 
@@ -826,21 +849,18 @@ body {
     font-weight: 800;
     text-transform: uppercase;
 }
-
 .Newsletter-text {
     margin-bottom: 2rem;
 
     font-size: 1.1rem;
     font-weight: 300;
 }
-
 .Newsletter-form {
     display: flex;
     flex-flow: row wrap;
     justify-content: center;
     gap: 0.5rem;
 }
-
 .Newsletter-form input {
     min-width: 220px;
     background-color: var(--color-tertiary);
@@ -852,7 +872,6 @@ body {
 
     flex: 1;
 }
-
 .Newsletter-button {
     background-color: var(--color-tertiary);
 
@@ -865,21 +884,31 @@ body {
     cursor: pointer;
     transition: 0.3s ease;
 }
-
 .Newsletter-button:hover {
     background-color: var(--color-secondary);
     transform: translateY(-2px);
     opacity: 0.9;
 }
-
 .Newsletter-button:active {
     transform: translateY(1px);
     color: var(--color-tertiary);
 }
+/* ---------- Newsletter ---------- */
 
-/* ------------------ */
-/* FOOTER */
 
+/* ---------- Footer ---------- */
+/* Descripción: Estilos para la sección de Footer.
+ * Estructura: 
+              - Footer
+              - Footer-info
+              - Footer-ul
+              - Footer-li
+              - Footer-icon
+              - Footer-text
+              - Footer-span--title
+              - Footer-span--sub
+              - Footer-logo          
+*/
 .Footer {
     background-color: var(--color-tertiary);
     padding: 2rem;
@@ -888,37 +917,29 @@ body {
     grid-template-columns: repeat(3, 1fr);
     box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.08);
 }
-
 .Footer-info {
     display: flex;
     flex-flow: column nowrap;
     justify-content: center;
     align-items: center;
 }
-
 .Footer-ul {
     display: flex;
     flex-flow: row nowrap;
     justify-content: center;
     align-items: center;
 }
-
 .Footer-li {
     padding: .7rem;
 }
-
-.Footer-a {}
-
 .Footer-icon {
     width: 30px;
     transition: all .5s ease;
 }
-
 .Footer-icon:hover {
     transform: scale(1.3);
     color: var(--color-secondary);
 }
-
 .Footer-text {
     padding: 1rem;
 
@@ -930,17 +951,12 @@ body {
 
     /* font-size: clamp(.3rem, 3vw , 1rem); */
 }
-
-.Footer-span {}
-
 .Footer-span--title {
     font-weight: 600;
 }
-
 .Footer-span--sub {
     font-weight: 300;
 }
-
 .Footer-logo {
     width: 300px;
     margin: auto;
@@ -949,24 +965,9 @@ body {
 
     grid-column: 3/4;
 }
-
-.Footer-spotify {
-    display: flex;
-    flex-flow: row nowrap;
-    justify-content: center;
-    align-items: center;
-}
-
-.Footer-player {
-    align-items: center;
-    border-radius: 10px;
-
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-    background-color: #921B6B;
-
-    overflow: hidden;
-}
-
+/* RESPONSIVE 
+Descripción: Responsive de Footer
+*/
 @media(max-width:1200px) {
     .Footer {
         display: grid;
@@ -986,16 +987,17 @@ body {
         order: 2;
     }
 }
-
-/* @media(max-width:600px){
-    .Footer-logo{
-        width: 200px;
-    }
-} */
+/* ---------- Footer ---------- */
 
 
-/* ------------------ */
-/* CATALOGO PAGE */
+/* ---------- Intro ---------- */
+/* Descripción: Estilos para la mayoria de intros de las páginas.
+ * Estructura: 
+              - Intro
+              - Intro-logo
+              - Intro-title
+      
+*/
 
 .Intro {
     width: 100%;
@@ -1011,14 +1013,12 @@ body {
 
     text-align: center;
 }
-
 .Intro-logo {
     width: 100%;
     max-width: 200px;
 
     color: var(--color-secondary);
 }
-
 .Intro-title {
     font-weight: 700;
     font-size: clamp(3rem, 3vw, 5rem);
@@ -1028,7 +1028,6 @@ body {
     position: relative;
     display: inline-block;
 }
-
 .Intro-title::after {
     content: "";
     display: block;
@@ -1039,10 +1038,23 @@ body {
 
     margin: 10px auto;
 }
+/* ---------- Intro ---------- */
 
-/* ------------------ */
-/* GENRE MARQUEE */
 
+/* PÁGINA DE CATÁLOGO */
+/* ---------- Géneros Literarios ---------- */
+/* Descripción: Estilos para la sección de Genre.
+ * Estructura: 
+              - Genre
+              - Genre-title
+              - Genre-trackWrapper
+              - Genre-track
+              - Genre-item
+              - Genre-item--hidden * Estuve batallando mucho con esto, hasta que decidí colocarle a algunas clases esta para esconderlas en responsive.
+              - Genre-icon
+              - Genre-label
+--------- Responsive @media()
+*/
 .Genre {
     width: 100%;
 
@@ -1050,7 +1062,6 @@ body {
     grid-template-rows: auto 1fr;
     gap: clamp(0.8rem, 2vw, 2rem);
 }
-
 .Genre-title {
     width: fit-content;
 
@@ -1063,7 +1074,6 @@ body {
 
     position: relative;
 }
-
 .Genre-title:after {
     content: "";
     display: block;
@@ -1079,18 +1089,15 @@ body {
 
     transition: transform .4s ease;
 }
-
 .Genre-title:hover::after {
     transform: scaleX(1);
 }
-
 .Genre-trackWrapper {
     width: 100%;
     margin: 0 auto;
 
     overflow: hidden;
 }
-
 .Genre-track {
     width: 300%;
 
@@ -1102,23 +1109,18 @@ body {
 
     animation: slideLeft 15s linear infinite;
 }
-
 .Genre-track:hover {
     animation-play-state: paused;
 }
-
 .Genre-item {
     position: relative;
     cursor: pointer;
 }
-
 .Genre-item--hidden {}
-
 .Genre-icon {
     max-height: 300px;
     transition: transform 30s ease;
 }
-
 .Genre-label {
     width: 200px;
     height: 50px;
@@ -1134,22 +1136,21 @@ body {
     text-align: center;
     transition: transform 20s ease;
 }
-
 .Genre-item:hover {
     transform: scale(1.1);
 }
-
 .Genre-item:active {
     transform: scale(1.03);
 }
-
 .Genre-label:hover {
     letter-spacing: 1px;
 }
-
 .Genre-label:active {
     font-weight: 700;
 }
+/* KEYFRAMES
+Descripción: Responsive de Genre
+*/
 
 @keyframes slideLeft {
     from {
@@ -1160,7 +1161,9 @@ body {
         transform: translateX(-50%);
     }
 }
-
+/* RESPONSIVE 
+Descripción: Responsive de Genre
+*/
 @media(max-width:600px) {
     .Genre {
         min-height: auto;
@@ -1182,11 +1185,21 @@ body {
         display: none;
     }
 }
+/* ---------- Géneros Literarios ---------- */
 
-
-/* ------------------ */
-/* Catalogue */
-
+/* ---------- Catálogo ---------- */
+/* Descripción: Estilos para la sección de Genre.
+ * Estructura: 
+              - Genre
+              - Genre-title
+              - Genre-trackWrapper
+              - Genre-track
+              - Genre-item
+              - Genre-item--hidden * Estuve batallando mucho con esto, hasta que decidí colocarle a algunas clases esta para esconderlas en responsive.
+              - Genre-icon
+              - Genre-label
+--------- Responsive @media()
+*/
 .Catalog {
     width: 100%;
     min-height: fit-content;
