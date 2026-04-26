@@ -119,7 +119,6 @@ svg {
 body {
     min-height: 100vh;
     hyphens: auto;
-    font-smooth: always;
     background-color: #fcfbf8;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -2052,7 +2051,7 @@ Descripción: Responsive de Authors
 
 .Editorial-wrapper {
     width: 90%;
-    max-width: 800;
+    max-width: fit-content;
     min-height: 50vh;
     background-color: var(--color-main);
 
