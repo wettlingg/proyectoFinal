@@ -1,23 +1,40 @@
 "use strict";
 
+
+// USO COMPLETO DE IA
+  // Descripción: En esta página está todo el codigo de los asides de carro de compra y wishlist, 
+  // los contadores de cantidad de libros elegidos. Tambien está la conexion entre paginas para recordar tanto en el carrito como en el wishlist.
+
+
+// ------------------
+// UTILIDAD PARA LOCALSTORAGE
+// ------------------
 const Storage = {
+	// Obtiene datos del localStorage
 	get(key) {
 		return JSON.parse(localStorage.getItem(key)) || [];
 	},
+	// Guarda datos en localStorage
 	set(key, value) {
 		localStorage.setItem(key, JSON.stringify(value));
 	}
 };
 
+// ------------------
+// MÓDULO PRINCIPAL DE TIENDA
+// ------------------
 const Shop = (() => {
+
+	// ESTADO GLOBAL (carrito y wishlist)
 	const state = {
 		cart: Storage.get("cart"),
 		wishlist: Storage.get("wishlist")
 	};
 
+	// REFERENCIAS AL DOM
 	const dom = {
-		cartCounts: document.querySelectorAll("#cartCount"),
-		wishlistCounts: document.querySelectorAll("#wishlistCount"),
+		cartCounts: document.querySelectorAll("#cartCount"), // contador carrito
+		wishlistCounts: document.querySelectorAll("#wishlistCount"), // contador wishlist
 		cartPanel: document.querySelector("#cartPanel"),
 		wishlistPanel: document.querySelector("#wishlistPanel"),
 		cartContent: document.querySelector("#cartContent"),
@@ -32,6 +49,9 @@ const Shop = (() => {
 		wishlistClose: document.querySelector(".WishlistPanel-close")
 	};
 
+	// ------------------
+	// ABRIR / CERRAR PANEL
+	// ------------------
 	const openPanel = (panel) => {
 		if (panel) {
 			panel.classList.add("isActive");
@@ -44,6 +64,9 @@ const Shop = (() => {
 		}
 	};
 
+	// ------------------
+	// ACTUALIZAR CONTADORES
+	// ------------------
 	const updateBadgeList = (nodes, value) => {
 		nodes.forEach((node) => {
 			node.textContent = value;
@@ -56,6 +79,9 @@ const Shop = (() => {
 		updateBadgeList(dom.wishlistCounts, state.wishlist.length);
 	};
 
+	// ------------------
+	// RENDER DEL CARRITO
+	// ------------------
 	const renderCart = () => {
 		if (!dom.cartContent || !dom.cartTotal) {
 			return;
@@ -65,6 +91,7 @@ const Shop = (() => {
 
 		let total = 0;
 
+		// Recorre productos del carrito
 		state.cart.forEach((item, index) => {
 			total += parseFloat(item.price);
 
@@ -83,22 +110,29 @@ const Shop = (() => {
 			`;
 		});
 
+		// Actualiza total
 		dom.cartTotal.textContent = `${total.toFixed(2)} €`;
 
+		// Mostrar mensaje si está vacío
 		if (dom.emptyCartMessage) {
 			dom.emptyCartMessage.style.display = state.cart.length > 0 ? "none" : "block";
 		}
 
+		// Mostrar botón checkout solo si hay productos
 		if (dom.goCheckout) {
 			dom.goCheckout.classList.toggle("show", state.cart.length > 0);
 		}
 	};
 
+	// ------------------
+	// RENDER DE WISHLIST
+	// ------------------
 	const renderWishlist = () => {
 		if (!dom.wishlistContent) {
 			return;
 		}
 
+		// Crear mensaje vacío si no existe
 		if (!dom.wishlistEmptyMessage && dom.wishlistContent.parentElement) {
 			const emptyMessage = document.createElement("p");
 			emptyMessage.id = "wishlistEmptyMessage";
@@ -110,6 +144,7 @@ const Shop = (() => {
 
 		dom.wishlistContent.innerHTML = "";
 
+		// Si no hay elementos
 		if (state.wishlist.length === 0) {
 			if (dom.wishlistEmptyMessage) {
 				dom.wishlistEmptyMessage.style.display = "block";
@@ -121,6 +156,7 @@ const Shop = (() => {
 			dom.wishlistEmptyMessage.style.display = "none";
 		}
 
+		// Renderizar items
 		state.wishlist.forEach((item, index) => {
 			dom.wishlistContent.innerHTML += `
 				<div class="WishlistItem">
@@ -138,6 +174,9 @@ const Shop = (() => {
 		});
 	};
 
+	// ------------------
+	// GUARDAR DATOS
+	// ------------------
 	const saveCart = () => {
 		Storage.set("cart", state.cart);
 	};
@@ -146,6 +185,9 @@ const Shop = (() => {
 		Storage.set("wishlist", state.wishlist);
 	};
 
+	// ------------------
+	// ACCIONES SOBRE ITEMS
+	// ------------------
 	const removeCartItem = (index) => {
 		state.cart.splice(index, 1);
 		saveCart();
@@ -174,7 +216,12 @@ const Shop = (() => {
 		updateBadges();
 	};
 
+	// ------------------
+	// EVENTOS
+	// ------------------
 	const bindEvents = () => {
+
+		// Abrir carrito
 		dom.cartIcons.forEach((icon) => {
 			icon.addEventListener("click", (event) => {
 				event.preventDefault();
@@ -182,6 +229,7 @@ const Shop = (() => {
 			});
 		});
 
+		// Abrir wishlist
 		dom.wishlistIcons.forEach((icon) => {
 			icon.addEventListener("click", (event) => {
 				event.preventDefault();
@@ -189,6 +237,7 @@ const Shop = (() => {
 			});
 		});
 
+		// Cerrar paneles
 		if (dom.cartClose) {
 			dom.cartClose.addEventListener("click", () => closePanel(dom.cartPanel));
 		}
@@ -197,6 +246,7 @@ const Shop = (() => {
 			dom.wishlistClose.addEventListener("click", () => closePanel(dom.wishlistPanel));
 		}
 
+		// Eliminar item del carrito (delegación de eventos)
 		if (dom.cartContent) {
 			dom.cartContent.addEventListener("click", (event) => {
 				const removeButton = event.target.closest(".CartItem-remove");
@@ -208,6 +258,7 @@ const Shop = (() => {
 			});
 		}
 
+		// Añadir item de wishlist al carrito
 		if (dom.wishlistContent) {
 			dom.wishlistContent.addEventListener("click", (event) => {
 				const addButton = event.target.closest(".WishlistItem-add");
@@ -225,6 +276,7 @@ const Shop = (() => {
 			});
 		}
 
+		// Ir a checkout
 		if (dom.goCheckout) {
 			dom.goCheckout.addEventListener("click", () => {
 				saveCart();
@@ -233,6 +285,9 @@ const Shop = (() => {
 		}
 	};
 
+	// ------------------
+	// INICIALIZACIÓN
+	// ------------------
 	const init = () => {
 		bindEvents();
 		renderCart();
@@ -252,15 +307,17 @@ const Shop = (() => {
 	};
 })();
 
+// Exponer módulo globalmente
 window.Shop = Shop;
+
+// Permitir eliminar desde HTML (onclick)
 window.removeWishlistItem = (index) => {
 	if (window.Shop) {
 		window.Shop.removeWishlistItem(index);
 	}
 };
 
+// Inicializar cuando carga el DOM
 document.addEventListener("DOMContentLoaded", () => {
 	window.Shop.init();
 });
-
-

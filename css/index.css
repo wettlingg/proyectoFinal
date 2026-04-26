@@ -300,12 +300,14 @@ Descripción: Responsive del header
         display: none;
     }
 }
+
 @media(max-width:600px) {
     .Header-logo {
         max-width: 200px;
     }
 
 }
+
 /* ---------- Header ---------- */
 
 
@@ -328,22 +330,26 @@ Descripción: Responsive del header
     padding: 80px 0 0 0;
     position: relative;
 }
+
 .Hero-content {
     width: 100%;
     min-height: 95vh;
     display: grid;
     grid-template-columns: 1fr 1.5fr;
 }
+
 .Hero-media {
     width: 100%;
     min-height: 100%;
     overflow: hidden;
 }
+
 .Hero-img {
     width: 100%;
     min-height: 100%;
     object-fit: cover;
 }
+
 .Hero-text {
     background-color: var(--color-tertiary);
 
@@ -354,25 +360,31 @@ Descripción: Responsive del header
     justify-content: center;
     align-items: start;
 }
+
 .Hero-tagline {
     color: var(--color-secondary);
     font-size: clamp(1.6rem, 3vw, 5rem);
 
     transition: all .3s ease;
 }
+
 .Hero-tagline strong {
     font-weight: 700;
 }
+
 .Hero-tagline:hover {
     letter-spacing: 5px;
     font-weight: 600;
 }
+
 .Hero-tagline strong:hover {
     font-weight: 800;
 }
+
 .Hero-logo {
     width: clamp(250px, 50vw, 1000px);
 }
+
 /* RESPONSIVE 
 Descripción: Responsive de Hero
 */
@@ -399,6 +411,7 @@ Descripción: Responsive de Hero
         object-fit: cover;
     }
 }
+
 /* ---------- Hero ---------- */
 
 
@@ -418,15 +431,18 @@ Descripción: Responsive de Hero
     background-color: var(--color-main);
     color: var(--color-tertiary);
 }
+
 .Logo-svg {
     width: clamp(80px, 50vw, 300px);
     color: var(--color-tertiary);
     transition: color 0.3s ease;
 }
+
 .Logo-trackWrapper {
     width: 100%;
     overflow: hidden;
 }
+
 .Logo-track {
     width: 300%;
     margin: 0 0 1rem;
@@ -437,10 +453,12 @@ Descripción: Responsive de Hero
 
     animation: slideLeft 15s linear infinite;
 }
+
 .Logo-item {
     margin: 1rem 0 0;
     position: relative;
 }
+
 /* RESPONSIVE 
 Descripción: Responsive de Logo Infinito
 */
@@ -449,11 +467,13 @@ Descripción: Responsive de Logo Infinito
         width: clamp(80px, 40vw, 300px);
     }
 }
+
 @media(max-width:600px) {
     .Hero-main {
         min-height: 50vh;
     }
 }
+
 /* ---------- Logo Infinito ---------- */
 
 
@@ -478,6 +498,7 @@ Descripción: Responsive de Logo Infinito
 
     position: relative;
 }
+
 .Identity-item {
     width: 100%;
     max-width: 1200px;
@@ -496,6 +517,7 @@ Descripción: Responsive de Logo Infinito
     text-align: center;
 
 }
+
 .Identity-btn {
     width: 100%;
     padding: 1rem;
@@ -512,13 +534,16 @@ Descripción: Responsive de Logo Infinito
     background-color: var(--color-secondary);
     transition: all .6s ease;
 }
+
 .Identity-btn:hover {
     letter-spacing: 5px;
     background-color: var(--color-main);
 }
+
 .Identity-btn:active {
     transition: all .3s ease;
 }
+
 .Identity-text {
     margin: 1rem 3rem 1rem 3rem;
 
@@ -530,21 +555,27 @@ Descripción: Responsive de Logo Infinito
     overflow: hidden;
 
 }
+
 .Identity-text--0 strong {
     font-weight: 700;
 }
+
 .Identity-text--0 {
     height: 0;
 }
+
 .Identity-text--1 {
     height: 0;
 }
+
 .Identity-text--2 {
     height: 0;
 }
+
 .isActive {
     height: auto;
 }
+
 /* ---------- Identidad ---------- */
 
 /* ---------- Bestseller ---------- */
@@ -564,6 +595,7 @@ Descripción: Responsive de Logo Infinito
     width: 100%;
     background-color: var(--color-secondary);
 }
+
 .Bestseller-title {
     min-height: 15vh;
     background-color: var(--color-main);
@@ -583,11 +615,13 @@ Descripción: Responsive de Logo Infinito
 
     text-align: center;
 }
+
 .Bestseller-title strong {
     font-weight: 500;
     font-size: 5.5rem;
     margin: 0 1rem 0;
 }
+
 .Bestseller-grid {
     width: 100%;
     max-width: 1300px;
@@ -599,6 +633,7 @@ Descripción: Responsive de Logo Infinito
     grid-template-columns: repeat(5, 1fr);
     gap: 3rem;
 }
+
 .Bestseller-img {
     width: 100%;
     max-height: fit-content;
@@ -611,9 +646,11 @@ Descripción: Responsive de Logo Infinito
 
     transition: all .3s ease;
 }
+
 .Bestseller-img:hover {
     transform: scale(.95);
 }
+
 .Bestseller-info {
     width: 100%;
     min-height: 100px;
@@ -630,10 +667,12 @@ Descripción: Responsive de Logo Infinito
     text-align: center;
     color: var(--color-tertiary);
 }
+
 .Bestseller-info:hover {
     background-color: var(--color-tertiary);
     color: var(--color-main);
 }
+
 .Bestseller-book {
     margin-bottom: .6rem;
 
@@ -641,9 +680,11 @@ Descripción: Responsive de Logo Infinito
     font-weight: 500;
     line-height: 1.2;
 }
+
 .Bestseller-author {
     font-size: .8rem;
 }
+
 /* RESPONSIVE 
 Descripción: Responsive de Bestseller
 */
@@ -653,6 +694,7 @@ Descripción: Responsive de Bestseller
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
 @media(max-width:900px) {
     .Bestseller-grid {
         width: 90%;
@@ -660,6 +702,7 @@ Descripción: Responsive de Bestseller
         grid-template-columns: 1fr;
     }
 }
+
 /* ---------- Bestseller ---------- */
 
 
@@ -678,6 +721,7 @@ Descripción: Responsive de Bestseller
     width: 100%;
     background-color: var(--color-secondary);
 }
+
 .Quote-title {
     width: 100%;
     min-height: 15vh;
@@ -697,11 +741,13 @@ Descripción: Responsive de Bestseller
     text-align: center;
 
 }
+
 .Quote-title strong {
     margin: 0 1rem 0;
     font-size: 4rem;
     font-weight: 500;
 }
+
 .Quotes-grid {
     width: 100%;
 
@@ -711,6 +757,7 @@ Descripción: Responsive de Bestseller
     grid-template-columns: repeat(3, 1fr);
 
 }
+
 /* Quote-book: 
 /* USO DE IA */
 /* Usé IA para simular el gradiente de un libro */
@@ -730,6 +777,7 @@ Descripción: Responsive de Bestseller
     position: relative;
     transition: transform 0.3s ease;
 }
+
 .Quote-book::before {
     content: "";
     position: absolute;
@@ -748,9 +796,11 @@ Descripción: Responsive de Bestseller
 
     pointer-events: none;
 }
+
 .Quote-book:hover {
     transform: scale(1.05);
 }
+
 .Quote-text {
     width: 100%;
 
@@ -767,10 +817,12 @@ Descripción: Responsive de Bestseller
     box-shadow: inset -10px 0 15px rgba(0, 0, 0, 0.1);
 
 }
+
 .Quote-text:hover {
     background-color: var(--color-main);
     color: var(--color-tertiary);
 }
+
 .Quote-author {
     width: 100%;
     padding-left: 1.5rem;
@@ -787,10 +839,12 @@ Descripción: Responsive de Bestseller
 
     box-shadow: inset 10px 0 15px rgba(0, 0, 0, 0.1);
 }
+
 .Quote-author:hover {
     background-color: var(--color-main);
     color: var(--color-tertiary);
 }
+
 /* RESPONSIVE 
 Descripción: Responsive de Quote
 */
@@ -798,6 +852,7 @@ Descripción: Responsive de Quote
     .Quotes-grid {
         grid-template-columns: 1fr;
     }
+
     .Quote-book {
         width: 90%;
         max-width: 300px;
@@ -805,11 +860,13 @@ Descripción: Responsive de Quote
         margin: 1rem auto;
     }
 }
+
 @media(max-width:600px) {
     .Quote-title strong {
         font-size: 3.5rem;
     }
 }
+
 /* ---------- Galería de Citas ---------- */
 
 
@@ -835,6 +892,7 @@ Descripción: Responsive de Quote
     align-items: center;
     justify-content: center;
 }
+
 .Newsletter-container {
     width: 100%;
     max-width: 600px;
@@ -842,6 +900,7 @@ Descripción: Responsive de Quote
     text-align: center;
     color: var(--color-tertiary);
 }
+
 .Newsletter-title {
     margin: 0 0 1rem;
 
@@ -849,18 +908,21 @@ Descripción: Responsive de Quote
     font-weight: 800;
     text-transform: uppercase;
 }
+
 .Newsletter-text {
     margin-bottom: 2rem;
 
     font-size: 1.1rem;
     font-weight: 300;
 }
+
 .Newsletter-form {
     display: flex;
     flex-flow: row wrap;
     justify-content: center;
     gap: 0.5rem;
 }
+
 .Newsletter-form input {
     min-width: 220px;
     background-color: var(--color-tertiary);
@@ -872,6 +934,7 @@ Descripción: Responsive de Quote
 
     flex: 1;
 }
+
 .Newsletter-button {
     background-color: var(--color-tertiary);
 
@@ -884,15 +947,18 @@ Descripción: Responsive de Quote
     cursor: pointer;
     transition: 0.3s ease;
 }
+
 .Newsletter-button:hover {
     background-color: var(--color-secondary);
     transform: translateY(-2px);
     opacity: 0.9;
 }
+
 .Newsletter-button:active {
     transform: translateY(1px);
     color: var(--color-tertiary);
 }
+
 /* ---------- Newsletter ---------- */
 
 
@@ -917,29 +983,35 @@ Descripción: Responsive de Quote
     grid-template-columns: repeat(3, 1fr);
     box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.08);
 }
+
 .Footer-info {
     display: flex;
     flex-flow: column nowrap;
     justify-content: center;
     align-items: center;
 }
+
 .Footer-ul {
     display: flex;
     flex-flow: row nowrap;
     justify-content: center;
     align-items: center;
 }
+
 .Footer-li {
     padding: .7rem;
 }
+
 .Footer-icon {
     width: 30px;
     transition: all .5s ease;
 }
+
 .Footer-icon:hover {
     transform: scale(1.3);
     color: var(--color-secondary);
 }
+
 .Footer-text {
     padding: 1rem;
 
@@ -951,12 +1023,15 @@ Descripción: Responsive de Quote
 
     /* font-size: clamp(.3rem, 3vw , 1rem); */
 }
+
 .Footer-span--title {
     font-weight: 600;
 }
+
 .Footer-span--sub {
     font-weight: 300;
 }
+
 .Footer-logo {
     width: 300px;
     margin: auto;
@@ -965,6 +1040,7 @@ Descripción: Responsive de Quote
 
     grid-column: 3/4;
 }
+
 /* RESPONSIVE 
 Descripción: Responsive de Footer
 */
@@ -987,6 +1063,7 @@ Descripción: Responsive de Footer
         order: 2;
     }
 }
+
 /* ---------- Footer ---------- */
 
 
@@ -1013,12 +1090,14 @@ Descripción: Responsive de Footer
 
     text-align: center;
 }
+
 .Intro-logo {
     width: 100%;
     max-width: 200px;
 
     color: var(--color-secondary);
 }
+
 .Intro-title {
     font-weight: 700;
     font-size: clamp(3rem, 3vw, 5rem);
@@ -1028,6 +1107,7 @@ Descripción: Responsive de Footer
     position: relative;
     display: inline-block;
 }
+
 .Intro-title::after {
     content: "";
     display: block;
@@ -1038,6 +1118,7 @@ Descripción: Responsive de Footer
 
     margin: 10px auto;
 }
+
 /* ---------- Intro ---------- */
 
 
@@ -1062,6 +1143,7 @@ Descripción: Responsive de Footer
     grid-template-rows: auto 1fr;
     gap: clamp(0.8rem, 2vw, 2rem);
 }
+
 .Genre-title {
     width: fit-content;
 
@@ -1074,6 +1156,7 @@ Descripción: Responsive de Footer
 
     position: relative;
 }
+
 .Genre-title:after {
     content: "";
     display: block;
@@ -1089,15 +1172,18 @@ Descripción: Responsive de Footer
 
     transition: transform .4s ease;
 }
+
 .Genre-title:hover::after {
     transform: scaleX(1);
 }
+
 .Genre-trackWrapper {
     width: 100%;
     margin: 0 auto;
 
     overflow: hidden;
 }
+
 .Genre-track {
     width: 300%;
 
@@ -1109,18 +1195,23 @@ Descripción: Responsive de Footer
 
     animation: slideLeft 15s linear infinite;
 }
+
 .Genre-track:hover {
     animation-play-state: paused;
 }
+
 .Genre-item {
     position: relative;
     cursor: pointer;
 }
+
 .Genre-item--hidden {}
+
 .Genre-icon {
     max-height: 300px;
     transition: transform 30s ease;
 }
+
 .Genre-label {
     width: 200px;
     height: 50px;
@@ -1136,20 +1227,25 @@ Descripción: Responsive de Footer
     text-align: center;
     transition: transform 20s ease;
 }
+
 .Genre-item:hover {
     transform: scale(1.1);
 }
+
 .Genre-item:active {
     transform: scale(1.03);
 }
+
 .Genre-label:hover {
     letter-spacing: 1px;
 }
+
 .Genre-label:active {
     font-weight: 700;
 }
+
 /* KEYFRAMES
-Descripción: Responsive de Genre
+Descripción: Animación de movimiento de iconos de Genre
 */
 
 @keyframes slideLeft {
@@ -1161,6 +1257,7 @@ Descripción: Responsive de Genre
         transform: translateX(-50%);
     }
 }
+
 /* RESPONSIVE 
 Descripción: Responsive de Genre
 */
@@ -1185,19 +1282,23 @@ Descripción: Responsive de Genre
         display: none;
     }
 }
+
 /* ---------- Géneros Literarios ---------- */
 
 /* ---------- Catálogo ---------- */
 /* Descripción: Estilos para la sección de Genre.
  * Estructura: 
-              - Genre
-              - Genre-title
-              - Genre-trackWrapper
-              - Genre-track
-              - Genre-item
-              - Genre-item--hidden * Estuve batallando mucho con esto, hasta que decidí colocarle a algunas clases esta para esconderlas en responsive.
-              - Genre-icon
-              - Genre-label
+              - Catalog
+              - Catalog-header
+              - Catalog-main
+              - Catalog-button
+              - Catalog-grid
+              - Catalog-book
+              - Catalog-img
+              - Catalog-info
+              - Catalog-buttons
+              - Catalog-btn
+              - Catalog-shop
 --------- Responsive @media()
 */
 .Catalog {
@@ -1273,11 +1374,14 @@ Descripción: Responsive de Genre
 
 }
 
-.Catalog-media {}
-
 .Catalog-img {
     width: 100%;
 }
+
+/* KEYFRAMES
+Descripción: Animación de vibración para cada libro del Catalog
+*CON AYUDA DE LA IA*
+*/
 
 @keyframes vibrate {
     0% {
@@ -1312,14 +1416,6 @@ Descripción: Responsive de Genre
 .Catalog-info {
     display: none;
 }
-
-.Catalog-title {}
-
-.Catalog-author {}
-
-.Catalog-desc {}
-
-.Catalog-price {}
 
 .Catalog-buttons {
     width: 100%;
@@ -1391,6 +1487,9 @@ Descripción: Responsive de Genre
     transform: scale(.9);
 }
 
+/* RESPONSIVE 
+Descripción: Responsive de Catalog
+*/
 @media (max-width: 1050px) {
 
     .Catalog-grid {
@@ -1409,9 +1508,32 @@ Descripción: Responsive de Genre
     }
 }
 
+/* ---------- Catálogo ---------- */
 
-/* ------------------ */
-/* LIGHTBOX */
+
+/* ---------- Lightbox ---------- */
+/* Descripción: Estilos para la sección de Genre. 
+En esta sección fui trabajando en conjunto a la IA, resolviendo problemas que iban a apreciendo e intentando que el codigo de javascript pudiera reflejar el contenido de cada uno de los libros.
+ * Estructura: 
+              - Lightbox
+              - Lightbox-overlay
+              - Lightbox-content
+              - Lightbox-img
+              - Lightbox-p
+              - Lightbox-books
+              - Lightbox-book
+              - Lightbox-close
+              - Lightbox-media
+              - Lightbox-body
+              - Lightbox-header
+              - Lightbox-title
+              - Lightbox-author
+              - Lightbox-details
+              - Lightbox-bottom
+              - Lightbox-price
+              - Lightbox-icon
+--------- Responsive @media()
+*/
 
 .Lightbox {
     width: 100%;
@@ -1439,10 +1561,6 @@ Descripción: Responsive de Genre
     align-items: center;
 
     background-color: rgba(0, 0, 0, 0.703);
-
-    /* padding-top: 50px;
-    padding-bottom: 40px; */
-
     overflow-y: auto;
 }
 
@@ -1619,6 +1737,9 @@ Descripción: Responsive de Genre
     transform: scale(1);
 }
 
+/* RESPONSIVE 
+Descripción: Responsive de Lightbox
+*/
 @media(max-width: 900px) {
     .Lightbox-overlay {
         align-items: start;
@@ -1647,12 +1768,24 @@ Descripción: Responsive de Genre
     }
 }
 
+/* ---------- Lightbox ---------- */
 
-
-
-
-/* ------------------ */
-/* NOSOTRXS PAGE */
+/* PÁGINA DE NOSOTRXS */
+/* ---------- Autores ---------- */
+/* Descripción: Estilos para la sección de Autores.
+ * Estructura: 
+              - Authors
+              - Authors-title
+              - Authors-grid
+              - Author-card
+              - Author-front
+              - Author-name
+              - Author-img
+              - Author-back
+              - Author-title
+              - Author-text
+--------- Responsive @media()
+*/
 
 .Authors {
     width: 100%;
@@ -1823,6 +1956,9 @@ Descripción: Responsive de Genre
 
 }
 
+/* RESPONSIVE 
+Descripción: Responsive de Authors
+*/
 @media (max-width: 1500px) {
     .Authors-grid {
         grid-template-columns: repeat(3, 1fr);
@@ -1853,10 +1989,26 @@ Descripción: Responsive de Genre
     }
 }
 
+/* ---------- Autores ---------- */
 
-/* ------------------ */
-/* EDITORIAL PAGE */
-/* Origen y sentido */
+
+/* PÁGINA DE EDITORIAL */
+/* ---------- Editorial ---------- */
+/* Descripción: Estilos para la sección de .
+ * Estructura: 
+              - Editorial
+              - Editorial-title
+              - Editorial-wrapper
+              - Editorial--main
+              - Editorial-span--main
+              - Editorial-span--sub
+              - Editorial-grid
+              - Editorial-text
+               - Editorial-wrapper--rev
+                - Editorial-main--right
+                - Editorial-phase
+--------- Responsive @media()
+*/
 
 .Editorial {
     width: 100%;
@@ -1929,8 +2081,6 @@ Descripción: Responsive de Genre
     transition: all .3s ease;
 }
 
-.Editorial-span {}
-
 .Editorial-span--main {
     font-size: clamp(2rem, 5vw, 5rem);
     margin-right: 1rem;
@@ -1971,7 +2121,6 @@ Descripción: Responsive de Genre
     line-height: 1.2;
 }
 
-
 .Editorial-text strong {
     font-weight: 500;
 }
@@ -1980,49 +2129,6 @@ Descripción: Responsive de Genre
     font-style: italic;
     opacity: 0.9;
 }
-
-/* ------------------ */
-/* Galleria de imagenes */
-
-.Gallery {
-    width: 100%;
-    min-height: auto;
-    background-color: var(--color-secondary);
-
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
-}
-
-.Gallery-items {
-    width: 90%;
-    margin: auto;
-
-    display: grid;
-    grid-template-columns: repeat(6, 1fr);
-}
-
-.Gallery-link {
-    display: block;
-    overflow: hidden;
-}
-
-.Gallery-item {
-    display: flex;
-}
-
-.Gallery-image {
-    width: 100%;
-
-    object-fit: cover;
-    transition: all .3s ease;
-}
-
-.Gallery-link:hover .Gallery-item {
-    filter: sepia(1);
-    transform: scale(1.05);
-}
-
-/* ------------------ */
-/* Origen y sentido */
 
 .Editorial-wrapper--rev {
     margin: auto;
@@ -2061,6 +2167,59 @@ Descripción: Responsive de Genre
     text-align: center;
 }
 
+/* ---------- Galería de imágenes ---------- */
+/* Descripción: Estilos para la sección de Galeria de imagenes decorativas, acordes al tema.
+ * Estructura: 
+              - Gallery
+              - Gallery-items
+              - Gallery-link
+              - Gallery-item
+              - Gallery-image
+              - Gallery-link
+
+*/
+
+.Gallery {
+    width: 100%;
+    min-height: auto;
+    background-color: var(--color-secondary);
+
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.Gallery-items {
+    width: 90%;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+}
+
+.Gallery-link {
+    display: block;
+    overflow: hidden;
+}
+
+.Gallery-item {
+    display: flex;
+}
+
+.Gallery-image {
+    width: 100%;
+
+    object-fit: cover;
+    transition: all .3s ease;
+}
+
+.Gallery-link:hover .Gallery-item {
+    filter: sepia(1);
+    transform: scale(1.05);
+}
+
+/* RESPONSIVE 
+Descripción: Responsive de Editorial.
+*/
+
 @media(max-width:1050px) {
     .Editorial-grid {
         grid-template-columns: 1fr;
@@ -2074,8 +2233,21 @@ Descripción: Responsive de Genre
         display: none;
     }
 }
+/* ---------- Editorial ---------- */
+
 
 /* FLOATING ACTIONS */
+/* ---------- SHOP y WISHLIST ASIDE ---------- */
+/* Descripción: Estilos para la sección de items de compra y lista de deseos.
+ * Estructura: 
+              - Shop-actions
+              - Shop-actions-item
+              - Shop-actions-item--cart
+              - Shop-actions-icon
+              - Shop-badge
+
+--------- Responsive @media()
+*/
 
 .Shop-actions {
     position: fixed;
@@ -2087,7 +2259,6 @@ Descripción: Responsive de Genre
     gap: 12px;
     z-index: 6;
 }
-
 .Shop-actions-item {
     width: 100px;
     min-height: 100px;
@@ -2141,8 +2312,6 @@ Descripción: Responsive de Genre
     top: 27px;
     right: 45px;
     z-index: 3;
-
-
 }
 
 .Shop-actions-item:hover {
@@ -2158,9 +2327,8 @@ Descripción: Responsive de Genre
     background-color: var(--color-secondary);
 }
 
-/* ------------------ */
-
 /*AYUDA DE IA PARA CARRITO DE COMPRAS  */
+/* ---------- Carrito de compra ---------- */
 
 .CartBadge {
     width: 17px;
@@ -2183,7 +2351,6 @@ Descripción: Responsive de Genre
 
     display: none;
 }
-
 .CartPanel {
     width: 350px;
     height: 100dvh;
@@ -2202,24 +2369,20 @@ Descripción: Responsive de Genre
     transition: right 0.3s ease;
 
 }
-
 .CartPanel.isActive {
     right: 0;
 }
-
 .CartPanel-header {
     display: flex;
     justify-content: space-between;
     padding: 1rem;
     border-bottom: 1px solid #333;
 }
-
 .CartPanel-text {
     font-weight: 700;
     text-transform: uppercase;
     font-size: 1rem;
 }
-
 .CartPanel-close {
     width: 20px;
     height: 20px;
@@ -2229,12 +2392,10 @@ Descripción: Responsive de Genre
     font-weight: 700;
     color: var(--color-main);
 }
-
 .CartPanel-close:hover {
     background-color: var(--color-tertiary);
     color: var(--color-main);
 }
-
 .CartPanel-content {
     padding: 2rem;
 
@@ -2242,7 +2403,6 @@ Descripción: Responsive de Genre
     overflow-y: auto;
     min-height: 0;
 }
-
 .CartEmpty {
     width: 100%;
     background-color: var(--color-secondary);
@@ -2260,35 +2420,29 @@ Descripción: Responsive de Genre
 
     transition: all .7s ease;
 }
-
 .CartEmpty:hover {
     color: var(--color-main);
     letter-spacing: 1px;
 }
-
 .CartPanel-footer {
     flex-shrink: 0;
     padding: 1rem;
     border-top: 1px solid #333;
 }
-
 .CartItem {
     display: flex;
     gap: 10px;
     padding: 10px 0;
     border-bottom: 1px solid #333;
 }
-
 .CartItem-img {
     width: 50px;
     height: 70px;
     object-fit: cover;
 }
-
 .CartItem-info {
     flex: 1;
 }
-
 .CartItem-remove {
     background: transparent;
     border: none;
@@ -2296,7 +2450,6 @@ Descripción: Responsive de Genre
     font-size: 18px;
     cursor: pointer;
 }
-
 .Checkout-btn {
     background-color: red;
 
@@ -2313,36 +2466,32 @@ Descripción: Responsive de Genre
 
     transition: all .3s ease;
 }
-
 .Checkout-btn.show {
     display: block;
     opacity: 1;
     transform: translateY(0);
     pointer-events: auto;
 }
-
 .Checkout-btn:hover {
     transform: scale(1.05);
 }
-
 .Checkout-btn:active {
     transform: scale(1);
 }
-
-
+/* RESPONSIVE 
+Descripción: Responsive de Carrito de compra
+*/
 @media(max-width:600px) {
     .CartPanel {
         width: 350px;
         min-height: 90vh;
     }
 }
+/* ---------- Carrito de compra ---------- */
 
 
-
-
-
-/* ------------------ */
-/* WISHLIST*/
+/* ---------- Wishlist ---------- */
+/*AYUDA DE IA PARA CARRITO DE COMPRAS */
 
 .WishlistPanel {
     width: 400px;
@@ -2367,7 +2516,6 @@ Descripción: Responsive de Genre
     box-shadow: -20px 0 40px rgba(0, 0, 0, 0.2);
     overflow: hidden;
 }
-
 .WishlistPanel-close {
     width: 32px;
     min-height: 32px;
@@ -2383,13 +2531,11 @@ Descripción: Responsive de Genre
 
     transition: transform .2s ease, background-color .2s ease;
 }
-
 .WishlistPanel-close:hover {
     background-color: var(--color-tertiary);
     color: var(--color-main);
     transform: scale(1.05);
 }
-
 .WishlistPanel-title {
     font-size: clamp(1.8rem, 2.6vw, 2.6rem);
     font-weight: 700;
@@ -2397,11 +2543,9 @@ Descripción: Responsive de Genre
     text-transform: uppercase;
     letter-spacing: 0.06em;
 }
-
 .WishlistPanel.isActive {
     right: 0;
 }
-
 .WishlistPanel-content {
     min-height: 0;
 
@@ -2414,7 +2558,6 @@ Descripción: Responsive de Genre
 
     overflow-y: auto;
 }
-
 .WishlistItem {
     width: 100%;
     max-width: 420px;
@@ -2436,7 +2579,6 @@ Descripción: Responsive de Genre
     position: relative;
 
 }
-
 .WishlistItem img {
     width: 72px;
     height: 104px;
@@ -2444,7 +2586,6 @@ Descripción: Responsive de Genre
     border-radius: 10px;
     box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
 }
-
 .WishlistItem p {
     font-size: 0.95rem;
     line-height: 1.4;
@@ -2453,19 +2594,16 @@ Descripción: Responsive de Genre
     text-align: left;
     padding: 0;
 }
-
 .WishlistItem p:first-child {
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.02em;
     margin-bottom: 0.25rem;
 }
-
 .WishlistItem p:last-child {
     font-size: 0.85rem;
     color: rgba(0, 0, 0, 0.7);
 }
-
 .WishlistItem-add {
     grid-column: 2 / 3;
     grid-row: 2 / 3;
@@ -2480,17 +2618,14 @@ Descripción: Responsive de Genre
     letter-spacing: 0.05em;
     transition: transform .2s ease, background-color .2s ease, color .2s ease;
 }
-
 .WishlistItem-add:hover {
     background-color: var(--color-secondary);
     color: var(--color-main);
     transform: translateY(-1px);
 }
-
 .WishlistItem-add:active {
     transform: translateY(0);
 }
-
 .WishlistItem-remove {
     position: absolute;
     top: 10px;
@@ -2507,21 +2642,24 @@ Descripción: Responsive de Genre
     font-weight: 700;
     transition: transform .2s ease, background-color .2s ease, color .2s ease;
 }
-
 .WishlistItem-remove:hover {
     background-color: var(--color-main);
     color: var(--color-tertiary);
     transform: scale(1.05);
 }
 
+/* RESPONSIVE 
+Descripción: Responsive de wishlist.
+*/
 @media(max-width:600px) {
     .WishlistPanel {
         width: 100%;
         min-height: 90vh;
     }
 }
+/* ---------- Wishlist ---------- */
 
-/* ------------------------------------------------ */
+
 .CartPanel-content,
 .WishlistPanel-content {
     flex: 1;
@@ -2536,11 +2674,42 @@ Descripción: Responsive de Genre
     flex-shrink: 0;
 }
 
-/* ------------------------------------------------ */
 
 
-/* ------------------ */
-/* CHECK OUT PAGE */
+/* PÁGINA DE CHECK OUT */ 
+/* ---------- Editorial ---------- */
+/* Descripción: Estilos para la sección de Checkout. Aquí fui trabaajando en conjunto con la ia, resolviendo problemas que iban apareciendo para la simulación de compra.
+ * Estructura: 
+              - Checkout
+              - Checkout-title
+              - Checkout-span
+              - CheckoutItem
+              - CheckoutItem-remove
+              - CheckoutItem-img
+              - CheckoutItem-info
+              - CheckoutItem-qty
+              - CheckoutItem-qtyBtn
+              - CheckoutItem-qtyVakue
+              - CheckoutItem-title
+              - CheckoutItem-author
+            - CheckoutItem-price
+            - Checkout-cart
+            - Checkout-total
+            - Checkout-payments
+            - Checkout-paymentsOptions
+            - Checkout-total
+            - Checkout-radio
+            - Checkout-paymentInfo
+            - Checkout-form
+            - Checkout-formTitle
+            - Checkout-fildset
+            - Checkout-legend
+            - Checkout-field
+            - Checkout-label
+            - Checkout-input
+            - CheckoutForm-submit
+            - Checkout-empty
+*/
 
 .Checkout {
     width: 100%;
@@ -2556,7 +2725,6 @@ Descripción: Responsive de Genre
     border-radius: 18px;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
 }
-
 .Checkout-title {
     width: 100%;
     max-width: 640px;
@@ -2573,7 +2741,6 @@ Descripción: Responsive de Genre
     text-transform: uppercase;
     background: var(--color-main);
 }
-
 .Checkout-span {
     width: 100%;
     margin: auto;
@@ -2586,19 +2753,15 @@ Descripción: Responsive de Genre
 
     transition: all .3s ease;
 }
-
 .Checkout-span--main {
     color: var(--color-secondary);
 }
-
 .Checkout-span--sub {
     color: var(--color-tertiary);
 }
-
 .Checkout-span:hover {
     letter-spacing: 5px;
 }
-
 .Checkout-sectionTitle {
 
     padding: .5rem;
@@ -2607,7 +2770,6 @@ Descripción: Responsive de Genre
     font-weight: 500;
     text-align: center;
 }
-
 .CheckoutItem {
     width: 90%;
     max-width: 700px;
@@ -2625,8 +2787,6 @@ Descripción: Responsive de Genre
 
     position: relative;
 }
-
-
 .CheckoutItem-remove {
     width: 28px;
     min-height: 28px;
@@ -2643,12 +2803,10 @@ Descripción: Responsive de Genre
     right: 10px;
     transition: transform .2s ease, background-color .2s ease;
 }
-
 .CheckoutItem-remove:hover {
     background-color: var(--color-main);
     transform: scale(1.05);
 }
-
 .CheckoutItem-img {
     width: 70px;
     min-height: 95px;
@@ -2657,18 +2815,15 @@ Descripción: Responsive de Genre
     border-radius: 8px;
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
 }
-
 .CheckoutItem-info {
     flex: 1;
 }
-
 .CheckoutItem-qty {
     display: flex;
     align-items: center;
     gap: .7rem;
     margin: .5rem 0 0;
 }
-
 .CheckoutItem-qtyBtn {
     width: 25px;
     height: 25px;
@@ -2681,19 +2836,16 @@ Descripción: Responsive de Genre
 
     transition: transform .2s ease, background-color .2s ease;
 }
-
 .CheckoutItem-qtyBtn:hover {
     background-color: var(--color-secondary);
     transform: scale(1.05);
 }
-
 .CheckoutItem-qtyValue {
     min-width: 24px;
     text-align: center;
     font-weight: 600;
     color: var(--color-main);
 }
-
 .CheckoutItem-title {
     font-size: 1rem;
     font-weight: 600;
@@ -2701,27 +2853,22 @@ Descripción: Responsive de Genre
     color: var(--color-main);
 
 }
-
 .CheckoutItem-author {
     font-size: .8rem;
     color: var(--color-main);
     margin: 0 0 8px;
 }
-
 .CheckoutItem-price {
     font-size: 1.2rem;
     font-weight: 700;
     color: var(--color-secondary);
 }
-
-
 .Checkout-cart {
     width: 100%;
     min-height: fit-content;
 
     margin: 0 auto 1.5rem;
 }
-
 .Checkout-total {
     width: 100%;
 
@@ -2738,7 +2885,6 @@ Descripción: Responsive de Genre
     border-radius: 12px;
     letter-spacing: 0.03em;
 }
-
 .Checkout-payments {
     display: flex;
     flex-flow: column;
@@ -2747,7 +2893,6 @@ Descripción: Responsive de Genre
     padding: .75rem 0 0;
     border-top: 1px solid rgba(0, 0, 0, 0.08);
 }
-
 .Checkout-paymentOption {
     border-radius: 12px;
     border: 1px solid rgba(0, 0, 0, 0.1);
@@ -2764,12 +2909,10 @@ Descripción: Responsive de Genre
     transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
     cursor: pointer;
 }
-
 .Checkout-paymentOption:hover {
     border-color: var(--color-secondary);
     transform: translateY(-1px);
 }
-
 .Checkout-radio {
     width: 18px;
     height: 18px;
@@ -2778,13 +2921,11 @@ Descripción: Responsive de Genre
     position: relative;
 
 }
-
 .Checkout-radio:checked {
     border-color: var(--color-secondary);
     background-color: var(--color-secondary);
     box-shadow: inset 0 0 0 4px var(--color-tertiary);
 }
-
 .Checkout-paymentInfo {
     margin-top: 0.25rem;
     padding: 0.75rem 1rem;
@@ -2794,7 +2935,6 @@ Descripción: Responsive de Genre
     font-size: 0.9rem;
     line-height: 1.4;
 }
-
 .Checkout-form {
     width: 100%;
     max-width: 900px;
@@ -2811,7 +2951,6 @@ Descripción: Responsive de Genre
     flex-direction: column;
     gap: 1.25rem;
 }
-
 .Checkout-formTitle {
 
     padding: .5rem;
@@ -2820,8 +2959,6 @@ Descripción: Responsive de Genre
     font-weight: 500;
     text-align: center;
 }
-
-
 .Checkout-fildset,
 .Checkout-fieldset {
     display: flex;
@@ -2830,7 +2967,6 @@ Descripción: Responsive de Genre
     padding: 0.75rem 0 0;
     border-top: 1px solid rgba(0, 0, 0, 0.08);
 }
-
 .Checkout-legent,
 .Checkout-legend {
     font-weight: 600;
@@ -2839,18 +2975,15 @@ Descripción: Responsive de Genre
     color: var(--color-main);
     margin-bottom: 0.5rem;
 }
-
 .Checkout-field {
     display: flex;
     flex-direction: column;
     gap: 0.5rem;
 }
-
 .Checkout-label {
     font-size: 0.9rem;
     color: rgba(0, 0, 0, 0.7);
 }
-
 .Checkout-input {
     padding: 0.85rem 1rem;
     border-radius: 12px;
@@ -2859,13 +2992,11 @@ Descripción: Responsive de Genre
     color: var(--color-main);
     transition: border-color .2s ease, box-shadow .2s ease;
 }
-
 .Checkout-input:focus {
     border-color: var(--color-secondary);
     box-shadow: 0 0 0 3px rgba(255, 202, 40, 0.25);
     outline: none;
 }
-
 .CheckoutForm-submit {
     background-color: var(--color-secondary);
 
@@ -2880,21 +3011,17 @@ Descripción: Responsive de Genre
 
     transition: all .3s ease;
 }
-
 .CheckoutForm-submit:hover {
     background-color: var(--color-main);
     color: var(--color-tertiary);
 }
-
 .CheckoutForm-submit:active {
     transform: scale(.9);
 }
-
 .CheckoutForm-submit:disabled {
     opacity: 0.5;
     cursor: not-allowed;
 }
-
 .Checkout-empty {
     text-align: center;
     color: rgba(0, 0, 0, 0.6);
@@ -2902,7 +3029,9 @@ Descripción: Responsive de Genre
     padding: 1rem;
 
 }
-
+/* RESPONSIVE 
+Descripción: Responsive de Checkout
+*/
 @media (max-width: 600px) {
     .Checkout {
         margin: 80px auto;
