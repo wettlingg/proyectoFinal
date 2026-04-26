@@ -120,8 +120,6 @@ body {
     min-height: 100vh;
     hyphens: auto;
     background-color: #fcfbf8;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
     overflow-x: hidden;
 }
 
@@ -2469,7 +2467,6 @@ Descripción: Responsive de Editorial.
     display: block;
     opacity: 1;
     transform: translateY(0);
-    pointer-events: auto;
 }
 .Checkout-btn:hover {
     transform: scale(1.05);
