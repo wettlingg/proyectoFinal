@@ -225,7 +225,11 @@ const Shop = (() => {
 		dom.cartIcons.forEach((icon) => {
 			icon.addEventListener("click", (event) => {
 				event.preventDefault();
-				openPanel(dom.cartPanel);
+				event.stopPropagation();
+				if (dom.cartPanel) {
+					closePanel(dom.wishlistPanel);
+					openPanel(dom.cartPanel);
+				}
 			});
 		});
 
@@ -233,7 +237,11 @@ const Shop = (() => {
 		dom.wishlistIcons.forEach((icon) => {
 			icon.addEventListener("click", (event) => {
 				event.preventDefault();
-				openPanel(dom.wishlistPanel);
+				event.stopPropagation();
+				if (dom.wishlistPanel) {
+					closePanel(dom.cartPanel);
+					openPanel(dom.wishlistPanel);
+				}
 			});
 		});
 

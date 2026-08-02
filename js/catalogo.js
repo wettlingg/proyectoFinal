@@ -7,30 +7,27 @@
 // usando la clase isActive que controlo con CSS
 
 
-const button = document.querySelector('.Header-toggle')
-const subMenu = document.querySelector('.Header-sub')
-
-console.log(button)
-console.log(subMenu)
-
-// añado evento click al botón
-// LE ADD CLASS toggle
-
-button.addEventListener('click', () => {
-    subMenu.classList.toggle('isActive')
-})
-
-// FILTRO CATÁLOGO POR GÉNERO
-
-// CUANDO HAGO CLICK EN UN (.Genre-item)
-// obtengo su atributo data-genre
-// comparo con cada libro (.Catalog-book)
-// muestro solo los que coinciden y oculto el resto
-
-// Cuando hago click en (.Catalog-button)
-// restablezco el catálogo completo (muestro todos)
-
 document.addEventListener('DOMContentLoaded', () => {
+
+    const button = document.querySelector('.Header-toggle')
+    const subMenu = document.querySelector('.Header-sub')
+
+    if (button && subMenu) {
+        button.addEventListener('click', (event) => {
+            event.preventDefault()
+            subMenu.classList.toggle('isActive')
+        })
+    }
+
+    // FILTRO CATÁLOGO POR GÉNERO
+
+    // CUANDO HAGO CLICK EN UN (.Genre-item)
+    // obtengo su atributo data-genre
+    // comparo con cada libro (.Catalog-book)
+    // muestro solo los que coinciden y oculto el resto
+
+    // Cuando hago click en (.Catalog-button)
+    // restablezco el catálogo completo (muestro todos)
 
     const genreItems = document.querySelectorAll('.Genre-item')
     const books = document.querySelectorAll('.Catalog-book')
@@ -41,10 +38,10 @@ document.addEventListener('DOMContentLoaded', () => {
         item.addEventListener('click', () => {
 
             // obtengo el género seleccionado desde el HTML (data-genre)
-            const selectedGenre = item.dataset.genre.toLowerCase()
+            const selectedGenre = item.dataset.genre?.toLowerCase()
 
             books.forEach(book => {
-                const bookGenre = book.dataset.genre.toLowerCase()
+                const bookGenre = book.dataset.genre?.toLowerCase()
 
                 // si coincide el género → se muestra
                 // si no → se oculta
@@ -57,11 +54,13 @@ document.addEventListener('DOMContentLoaded', () => {
     })
 
     // BOTÓN CATÁLOGO (reset filtro)
-    catalogButton.addEventListener('click', () => {
-        books.forEach(book => {
-            book.style.display = 'block'
+    if (catalogButton) {
+        catalogButton.addEventListener('click', () => {
+            books.forEach(book => {
+                book.style.display = 'block'
+            })
         })
-    })
+    }
 
 })
 
@@ -72,64 +71,70 @@ document.addEventListener('DOMContentLoaded', () => {
 // se abre el lightbox
 // y se rellenan los datos dinámicamente con info del libro
 
-const openButtons = document.querySelectorAll(`.Catalog-btn--open`)
-const lightbox = document.querySelector(`.Lightbox`)
-const closeButton = document.querySelector(`.Lightbox-close`)
+document.addEventListener('DOMContentLoaded', () => {
+    const openButtons = document.querySelectorAll('.Catalog-btn--open')
+    const lightbox = document.querySelector('.Lightbox')
+    const closeButton = lightbox ? lightbox.querySelector('.Lightbox-close') : null
 
-// verifico que todo está bien seleccionado
-console.log(openButtons)
-console.log(lightbox)
-console.log(closeButton)
+    if (!lightbox) {
+        return
+    }
 
-// recorro todos los botones "Detalles"
-openButtons.forEach(button => {
-    button.addEventListener(`click`, (e) => {
+    // recorro todos los botones "Detalles"
+    openButtons.forEach(button => {
+        button.addEventListener('click', (e) => {
 
-        // busco el contenedor del libro clicado
-        const book = e.target.closest(`.Catalog-book`)
+            // busco el contenedor del libro clicado
+            const book = e.target.closest('.Catalog-book')
 
-        // saco la información del libro desde el DOM
-        const title = book.querySelector(`.Catalog-title`).textContent
-        const author = book.querySelector(`.Catalog-author`).textContent
-        const description = book.querySelector(`.Catalog-desc`).textContent
-        const price = book.querySelector(`.Catalog-price`).textContent
-        const img = book.querySelector(`.Catalog-img`).src
+            if (!book) {
+                return
+            }
 
-        // RELLENAR LIGHTBOX CON DATOS DE CADA LIBRO
+            // saco la información del libro desde el DOM
+            const title = book.querySelector('.Catalog-title')?.textContent || ''
+            const author = book.querySelector('.Catalog-author')?.textContent || ''
+            const description = book.querySelector('.Catalog-desc')?.textContent || ''
+            const price = book.querySelector('.Catalog-price')?.textContent || ''
+            const img = book.querySelector('.Catalog-img')?.src || ''
 
-        lightbox.querySelector(`.Lightbox-title`).textContent = title
-        lightbox.querySelector(`.Lightbox-author`).textContent = author
-        lightbox.querySelector(`.Lightbox-details`).textContent = description
-        lightbox.querySelector(`.Lightbox-price`).textContent = price
-        lightbox.querySelector(`.Lightbox-img`).src = img
+            // RELLENAR LIGHTBOX CON DATOS DE CADA LIBRO
 
-        // mostrar el lightbox
-        lightbox.classList.add(`isActive`)
+            lightbox.querySelector('.Lightbox-title').textContent = title
+            lightbox.querySelector('.Lightbox-author').textContent = author
+            lightbox.querySelector('.Lightbox-details').textContent = description
+            lightbox.querySelector('.Lightbox-price').textContent = price
+            lightbox.querySelector('.Lightbox-img').src = img
+
+            // mostrar el lightbox
+            lightbox.classList.add('isActive')
+        })
     })
-})
 
-//CUANDO HAGO CLICK EN .Lightbox-close
-// cierro el lightbox quitando la clase
+    //CUANDO HAGO CLICK EN .Lightbox-close
+    // cierro el lightbox quitando la clase
 
-closeButton.addEventListener(`click`, () => {
-    lightbox.classList.remove(`isActive`)
-})
-
-
-// CERRAR CON TECLA ESC
-// si el lightbox está abierto y pulso Escape → se cierra
-document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && lightbox.classList.contains('isActive')) {
-        lightbox.classList.remove('isActive')
+    if (closeButton) {
+        closeButton.addEventListener('click', () => {
+            lightbox.classList.remove('isActive')
+        })
     }
-})
 
-// CERRAR HACIENDO CLICK FUERA
-// si hago click en el overlay (fondo oscuro) → se cierra
-lightbox.addEventListener('click', (e) => {
-    if (e.target.classList.contains('Lightbox-overlay')) {
-        lightbox.classList.remove('isActive')
-    }
+    // CERRAR CON TECLA ESC
+    // si el lightbox está abierto y pulso Escape → se cierra
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && lightbox.classList.contains('isActive')) {
+            lightbox.classList.remove('isActive')
+        }
+    })
+
+    // CERRAR HACIENDO CLICK FUERA
+    // si hago click en el overlay (fondo oscuro) → se cierra
+    lightbox.addEventListener('click', (e) => {
+        if (e.target.classList.contains('Lightbox-overlay')) {
+            lightbox.classList.remove('isActive')
+        }
+    })
 })
 
 
@@ -137,64 +142,63 @@ lightbox.addEventListener('click', (e) => {
   /// IAAAAAA
 //CARRITO DE COMPRAS Y WISHLIST GLOBAL
 
-// selecciono todos los botones de "añadir al carrito"
-const cartButtons = document.querySelectorAll('.Catalog-shop');
+document.addEventListener('DOMContentLoaded', () => {
+  // selecciono todos los botones de "añadir al carrito"
+  const cartButtons = document.querySelectorAll('.Catalog-shop');
 
-// recorro cada botón
-cartButtons.forEach((button) => {
-  button.addEventListener('click', (e) => {
+  // recorro cada botón
+  cartButtons.forEach((button) => {
+    button.addEventListener('click', (e) => {
 
-    // busco el libro asociado al botón
-    const book = e.target.closest('.Catalog-book');
+      // busco el libro asociado al botón
+      const book = e.target.closest('.Catalog-book');
 
-    if (!book) {
-      return;
-    }
+      if (!book) {
+        return;
+      }
 
-    // creo un objeto con los datos del libro
-    const item = {
-      title: book.querySelector('.Catalog-title').textContent,
-      author: book.querySelector('.Catalog-author').textContent,
-      price: book.querySelector('.Catalog-price').textContent,
-      img: book.querySelector('.Catalog-img').src
-    };
+      // creo un objeto con los datos del libro
+      const item = {
+        title: book.querySelector('.Catalog-title')?.textContent || '',
+        author: book.querySelector('.Catalog-author')?.textContent || '',
+        price: book.querySelector('.Catalog-price')?.textContent || '',
+        img: book.querySelector('.Catalog-img')?.src || ''
+      };
 
-    // si existe el módulo Shop → añado al carrito
-    if (window.Shop && typeof window.Shop.addToCart === 'function') {
-      window.Shop.addToCart(item);
-    }
+      // si existe el módulo Shop → añado al carrito
+      if (window.Shop && typeof window.Shop.addToCart === 'function') {
+        window.Shop.addToCart(item);
+      }
+    });
   });
-});
 
-// icono de wishlist dentro del lightbox
-const lightboxWishlistIcon = document.querySelector('.Lightbox-icon');
+  // icono de wishlist dentro del lightbox
+  const lightboxWishlistIcon = document.querySelector('.Lightbox-icon');
 
-if (lightboxWishlistIcon) {
-  lightboxWishlistIcon.addEventListener('click', () => {
+  if (lightboxWishlistIcon) {
+    lightboxWishlistIcon.addEventListener('click', () => {
 
-    // creo objeto desde los datos del lightbox (no del catálogo)
-    const item = {
-      title: document.querySelector('.Lightbox-title').textContent,
-      author: document.querySelector('.Lightbox-author').textContent,
-      price: document.querySelector('.Lightbox-price').textContent,
-      img: document.querySelector('.Lightbox-img').src
-    };
+      // creo objeto desde los datos del lightbox (no del catálogo)
+      const item = {
+        title: document.querySelector('.Lightbox-title')?.textContent || '',
+        author: document.querySelector('.Lightbox-author')?.textContent || '',
+        price: document.querySelector('.Lightbox-price')?.textContent || '',
+        img: document.querySelector('.Lightbox-img')?.src || ''
+      };
 
-    // lo añado a wishlist si la función existe
-    if (window.Shop && typeof window.Shop.addToWishlist === 'function') {
-      window.Shop.addToWishlist(item);
-    }
-  });
-}
+      // lo añado a wishlist si la función existe
+      if (window.Shop && typeof window.Shop.addToWishlist === 'function') {
+        window.Shop.addToWishlist(item);
+      }
+    });
+  }
 
-// esto permite abrir automáticamente un libro desde la URL
-// ejemplo: catalogo.html?libro=nombre-del-libro
-
-document.addEventListener("DOMContentLoaded", () => {
+  // esto permite abrir automáticamente un libro desde la URL
+  // ejemplo: catalogo.html?libro=nombre-del-libro
 
   // leo parámetros de la URL
   const params = new URLSearchParams(window.location.search);
-  const libro = params.get("libro");
+  const libro = params.get('libro');
 
   if (libro) {
 
@@ -204,12 +208,12 @@ document.addEventListener("DOMContentLoaded", () => {
     if (elemento) {
 
       // Scroll suave hasta el libro en la página
-      elemento.scrollIntoView({ behavior: "smooth", block: "center" });
+      elemento.scrollIntoView({ behavior: 'smooth', block: 'center' });
 
       // espero un poco (para que cargue bien)
       // y simulo click en el botón de detalles
       setTimeout(() => {
-        const boton = elemento.querySelector(".Catalog-btn--open");
+        const boton = elemento.querySelector('.Catalog-btn--open');
         if (boton) boton.click();
       }, 500);
     }
