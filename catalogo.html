@@ -1171,7 +1171,7 @@ Estructura general:
 
         <!-- CARRITO -->
 
-        <a href="#" class="Shop-actions-item Shop-actions-item--cart" aria-label="See cart">
+        <a href="#" class="Shop-actions-item Shop-actions-item--cart" aria-label="See cart" onclick="event.preventDefault(); window.openCartPanel && window.openCartPanel(); return false;">
             <span id="cartCount" class="CartBadge">0</span>
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="Shop-actions-icon"
                 viewBox="0 0 16 16">
@@ -1182,7 +1182,7 @@ Estructura general:
 
         <!-- WISHLIST -->
 
-        <a href="#" class="Shop-actions-item Shop-actions-item--wishlist" aria-label="Wishlist">
+        <a href="#" class="Shop-actions-item Shop-actions-item--wishlist" aria-label="Wishlist" onclick="event.preventDefault(); window.openWishlistPanel && window.openWishlistPanel(); return false;">
             <span id="wishlistCount" class="Shop-badge">0</span>
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="Shop-actions-icon"
                 viewBox="0 0 16 16">
