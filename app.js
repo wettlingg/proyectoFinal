@@ -65,6 +65,7 @@ const Shop = (() => {
 		if (panel) {
 			panel.classList.remove("isActive");
 			panel.setAttribute("aria-hidden", "true");
+			panel.style.right = panel.id === "wishlistPanel" ? "-100%" : "-350px";
 		}
 	};
 
@@ -134,7 +135,7 @@ const Shop = (() => {
 
 		// Mostrar botón checkout solo si hay productos
 		if (dom.goCheckout) {
-			dom.goCheckout.classList.toggle("show", state.cart.length > 0);
+			dom.goCheckout.classList.add("show");
 		}
 	};
 
@@ -253,14 +254,44 @@ const Shop = (() => {
 			});
 		});
 
-		// Cerrar paneles
+		// Cerrar paneles (solo el botón superior)
 		if (dom.cartClose) {
-			dom.cartClose.addEventListener("click", () => closePanel(dom.cartPanel));
+			dom.cartClose.addEventListener("click", (event) => {
+				event.preventDefault();
+				event.stopPropagation();
+				closePanel(dom.cartPanel);
+			});
 		}
 
 		if (dom.wishlistClose) {
-			dom.wishlistClose.addEventListener("click", () => closePanel(dom.wishlistPanel));
+			dom.wishlistClose.addEventListener("click", (event) => {
+				event.preventDefault();
+				event.stopPropagation();
+				closePanel(dom.wishlistPanel);
+			});
 		}
+
+		document.addEventListener("click", (event) => {
+			const clickedInsideCart = dom.cartPanel && dom.cartPanel.contains(event.target);
+			const clickedInsideWishlist = dom.wishlistPanel && dom.wishlistPanel.contains(event.target);
+			const clickedOnAction = event.target.closest(".Shop-actions-item");
+			const clickedOnCartClose = event.target.closest(".CartPanel-close");
+			const clickedOnWishlistClose = event.target.closest(".WishlistPanel-close");
+			const clickedOnRemoveButton = event.target.closest(".CartItem-remove");
+
+			if (clickedOnRemoveButton) {
+				return;
+			}
+
+			if (clickedOnCartClose || clickedOnWishlistClose) {
+				return;
+			}
+
+			if (!clickedInsideCart && !clickedInsideWishlist && !clickedOnAction) {
+				closePanel(dom.cartPanel);
+				closePanel(dom.wishlistPanel);
+			}
+		});
 
 		document.addEventListener("keydown", (event) => {
 			if (event.key === "Escape") {
@@ -301,9 +332,12 @@ const Shop = (() => {
 
 		// Ir a checkout
 		if (dom.goCheckout) {
-			dom.goCheckout.addEventListener("click", () => {
+			dom.goCheckout.addEventListener("click", (event) => {
+				event.preventDefault();
+				event.stopPropagation();
 				saveCart();
-				window.location.href = "checkout.html";
+				closePanel(dom.cartPanel);
+				window.location.assign("checkout.html");
 			});
 		}
 	};
@@ -367,6 +401,23 @@ window.closeWishlistPanel = () => {
 		panel.classList.remove("isActive");
 		panel.setAttribute("aria-hidden", "true");
 	}
+};
+
+window.goToCheckout = () => {
+	if (window.Shop) {
+		window.Shop.renderCart();
+	}
+	if (window.localStorage) {
+		const cart = JSON.parse(localStorage.getItem("cart") || "[]");
+		localStorage.setItem("cart", JSON.stringify(cart));
+	}
+	const panel = document.getElementById("cartPanel");
+	if (panel) {
+		panel.classList.remove("isActive");
+		panel.setAttribute("aria-hidden", "true");
+		panel.style.right = "-350px";
+	}
+	window.location.assign("checkout.html");
 };
 
 // Permitir eliminar desde HTML (onclick)

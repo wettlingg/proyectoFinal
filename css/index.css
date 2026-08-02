@@ -2449,6 +2449,9 @@ Descripción: Responsive de Editorial.
 }
 .Checkout-btn {
     background-color: red;
+    color: var(--color-tertiary);
+    text-decoration: none;
+    display: none;
 
     margin: 10px 0 0;
     padding: .5rem 1rem;
@@ -2459,7 +2462,6 @@ Descripción: Responsive de Editorial.
     opacity: 0;
     transform: translateY(10px);
     pointer-events: none;
-    display: none;
 
     transition: all .3s ease;
 }
@@ -2467,6 +2469,7 @@ Descripción: Responsive de Editorial.
     display: block;
     opacity: 1;
     transform: translateY(0);
+    pointer-events: auto;
 }
 .Checkout-btn:hover {
     transform: scale(1.05);
